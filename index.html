@@ -5534,7 +5534,19 @@ var CH_BY={};CH.forEach(function(c){CH_BY[c.n]=c;});
 
 /* ---------- state + persistence ---------- */
 var KEY="sf-mastery-roadmap.v1";
-function normState(o){o=o&&typeof o==="object"?o:{};var g=+o.goal;return {done:o.done&&typeof o.done==="object"?o.done:{},quiz:o.quiz&&typeof o.quiz==="object"?o.quiz:{},days:o.days&&typeof o.days==="object"?o.days:{},goal:g>=1&&g<=7?g:4};}
+/* Week video tasks <-> masterclass chapter ticks. A week task such as
+   "Admin Masterclass · 1:40:47 → 5:31:55" owns the chapters that start in that range. */
+var VLINK={},VCH_TASK={};
+WEEKS.forEach(function(wk){wk.items.forEach(function(it){
+  var m=/^(Admin|Developer) Masterclass · ([0-9:]+) → ([0-9:]+|end)$/.exec(it.label||"");if(!m)return;
+  var v=m[1]==="Admin"?"a":"d",a=sec(m[2]),b=m[3]==="end"?VIDS[v].end:sec(m[3]),ids=[];
+  VCH[v].forEach(function(r,i){var s=sec(r[0]);if(s>=a&&s<b){var id="v"+v+"-"+pad(i+1);ids.push(id);VCH_TASK[id]=it.id;}});
+  if(ids.length)VLINK[it.id]=ids;
+});});
+function linkVideos(done){Object.keys(VLINK).forEach(function(t){var ids=VLINK[t];
+  if(done[t])ids.forEach(function(id){done[id]=true;});
+  else if(ids.every(function(id){return done[id];}))done[t]=true;});return done;}
+function normState(o){o=o&&typeof o==="object"?o:{};var g=+o.goal;return {done:linkVideos(o.done&&typeof o.done==="object"?o.done:{}),quiz:o.quiz&&typeof o.quiz==="object"?o.quiz:{},days:o.days&&typeof o.days==="object"?o.days:{},goal:g>=1&&g<=7?g:4};}
 var state=normState();
 try{var raw=localStorage.getItem(KEY);if(raw)state=normState(JSON.parse(raw));}catch(e){}
 var dbRef=null,writing=false,again=false,timer=null,dirty=false;
@@ -6096,6 +6108,8 @@ function refresh(){
 document.addEventListener("change",function(e){
   var cb=e.target;if(!cb.matches||!cb.matches("input[data-id]"))return;
   var id=cb.getAttribute("data-id");if(cb.checked){state.done[id]=true;logStudy();}else delete state.done[id];
+  if(VLINK[id])VLINK[id].forEach(function(v){if(cb.checked)state.done[v]=true;else delete state.done[v];});
+  else if(VCH_TASK[id]){var t=VCH_TASK[id];if(!cb.checked)delete state.done[t];else if(VLINK[t].every(function(v){return state.done[v];}))state.done[t]=true;}
   persist();refresh();
   if(id.indexOf("wkdone-")===0&&cb.checked&&cb.id.indexOf("cb-t-")===0){buildToday();refresh();window.scrollTo(0,0);}
 });
