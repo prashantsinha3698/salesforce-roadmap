@@ -1,0 +1,572 @@
+
+<div class="shell">
+  <header class="topbar">
+    <button class="iconbtn" id="navOpen" type="button" aria-label="Open menu" aria-controls="rail" aria-expanded="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg></button>
+    <a class="tb-brand" href="#home">Salesforce Mastery Roadmap</a>
+    <span class="tb-pct num" id="topPct" title="Core plan done">0%</span>
+  </header>
+  <div class="scrim" id="scrim"></div>
+  <aside class="rail" id="rail" aria-label="Menu">
+    <div class="rail-head"><a class="brand" href="#home"><b>Salesforce Mastery Roadmap</b><span>Admin · Platform Developer · Agentforce Specialist · self-paced</span></a><button class="iconbtn collapse" id="railMin" type="button" aria-label="Collapse menu" aria-pressed="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11.5 5-5 5 5 5M16 4v12"/></svg></button><button class="iconbtn close" id="navClose" type="button" aria-label="Close menu"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#home" data-nav="home" title="Home"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 9.2 10 3.5l7 5.7V16a1 1 0 0 1-1 1h-3.6v-4.6H7.6V17H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+      <a href="#today" data-nav="today" title="This week"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l2.5 2"/></svg><span>This week</span></a>
+      <a href="#roadmap" data-nav="roadmap" title="Roadmap"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2.5 16.5 7.5 8l3 4 2.5-3 4.5 7.5z"/><path d="M13 4.5h3.5M14.75 3v3"/></svg><span>Roadmap</span></a>
+      <a href="#course" data-nav="course" title="Course"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 4.5h5.5A1.5 1.5 0 0 1 10 6v10a1.5 1.5 0 0 0-1.5-1.5H3zM17 4.5h-5.5A1.5 1.5 0 0 0 10 6v10a1.5 1.5 0 0 1 1.5-1.5H17z"/></svg><span>Course</span></a>
+      <a href="#videos" data-nav="videos" title="Video guide"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="4" width="15" height="12" rx="2.5"/><path d="M8.5 7.5v5l4-2.5z"/></svg><span>Video guide</span></a>
+      <a href="#interview" data-nav="interview" title="Interview prep"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 5.5h14v8H9l-4 3v-3H3z"/><path d="M7 9h6"/></svg><span>Interview prep</span></a>
+      <a href="#projects" data-nav="projects" title="Projects"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="4" width="14" height="12" rx="2"/><path d="M3 8h14M7 4v4"/></svg><span>Projects</span></a>
+      <a href="#explore" data-nav="explore" title="Beyond the exams"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7"/><path d="m12.8 7.2-1.6 4-4 1.6 1.6-4z" stroke-linejoin="round"/></svg><span>Beyond the exams</span></a>
+      <a href="#certs" data-nav="certs" title="Certifications"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="8" r="4.5"/><path d="m7.2 11.6-1.2 5.4 4-2 4 2-1.2-5.4"/></svg><span>Certifications</span></a>
+      <a href="#trailhead" data-nav="trailhead" title="Trailhead"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M10 2.5 16 5v4.5c0 3.6-2.6 6.3-6 8-3.4-1.7-6-4.4-6-8V5z"/><path d="m7.5 10 1.8 1.8 3.3-3.6"/></svg><span>Trailhead</span></a>
+      <a href="#library" data-nav="library" title="Library"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 3.5v13M8 3.5v13M12 4l3.6 12.2"/></svg><span>Library</span></a>
+    </nav>
+    <div class="rail-stats">
+      <div class="eyebrow">Overall progress</div>
+      <div class="big num" id="railPct">0%</div>
+      <div class="bar"><i id="railBar"></i></div>
+      <div class="muted num" style="font-size:13px" id="railCount">0 of 0 tasks</div>
+      <div class="sync" id="sync" data-s="local"><i></i><span>Saved in this browser</span><a href="#backup">Back up</a></div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= HOME ================= -->
+    <section class="view" data-view="home" id="v-home">
+      <div class="hhero">
+        <div class="stack">
+          <span class="eyebrow">Salesforce Mastery Roadmap · self-paced</span>
+          <h1 id="hTitle">Learn Salesforce properly, one week at a time</h1>
+          <p class="muted" id="hSub" style="max-width:60ch"></p>
+          <div class="row"><a class="btn" id="hGo" href="#today">Start Week 0</a><a class="btn ghost" href="#course">Browse the course</a></div>
+        </div>
+        <div class="hstats">
+          <div><b class="num" id="hPct">0%</b><span>of the core plan done</span></div>
+          <div><b class="num" id="hStreak">0</b><span>week streak</span></div>
+          <div><b class="num" id="hDays">0/4</b><span>study days this week</span></div>
+        </div>
+      </div>
+
+      <div class="card stack">
+        <div class="row" style="justify-content:space-between"><h2>Your trail</h2><span class="muted" style="font-size:14px">Each stop is a week. Tap one to open it.</span></div>
+        <div class="trail" id="trail"></div>
+        <div class="tlegend" id="tLegend"></div>
+        <p class="muted" style="font-size:13.5px">Filled stops are finished weeks and the ringed stop is where you are. Flags mark the three exams and the end of the core plan; the dotted stretch is the optional MuleSoft track.</p>
+      </div>
+
+      <div class="grid2">
+        <div class="card stack">
+          <h3>Study days this week</h3>
+          <div class="wdays" id="hWeekDots"></div>
+          <p id="hMsg" style="font-size:15px"></p>
+          <div class="row"><button class="btn" id="hToday" type="button">I studied today</button>
+            <label class="goal" for="hGoal">Weekly goal <select id="hGoal"></select> days</label></div>
+          <p class="muted" style="font-size:13.5px">A study day is any day you tick a task, lock in a quiz answer or press the button. Your streak counts the weeks in a row you reach your goal, so rest days never break it.</p>
+        </div>
+        <div class="card stack">
+          <div class="row" style="justify-content:space-between"><h3>Next up in Week <span id="hWkN">0</span></h3><a href="#today" style="font-size:14px;font-weight:700">Whole week</a></div>
+          <ul class="tasks" id="hNext"></ul>
+        </div>
+      </div>
+
+      <div class="card stack" id="backup">
+        <h2>Your progress lives in this browser</h2>
+        <p class="muted" style="max-width:68ch">No account and no server. Your ticks, quiz answers and study days are saved on this device only, so clearing site data or switching browsers starts you fresh. To move your progress, copy a backup code here and restore it on the other device.</p>
+        <div class="row"><button class="btn" id="bkCopy" type="button">Copy backup code</button><button class="btn ghost" id="bkDown" type="button">Download backup file</button><span class="muted" id="bkMsg" role="status" style="font-size:14px"></span></div>
+        <textarea id="bkOut" rows="3" readonly hidden aria-label="Your backup code"></textarea>
+        <details class="bkrestore"><summary>Restore from a backup</summary>
+          <div class="stack">
+            <textarea id="bkIn" rows="3" placeholder="Paste a backup code" aria-label="Backup code to restore"></textarea>
+            <div class="row"><label class="btn ghost" for="bkFile">Choose a backup file</label><input type="file" id="bkFile" accept=".json,.txt,application/json,text/plain" hidden>
+              <button class="btn" id="bkMerge" type="button">Merge into this device</button><button class="btn ghost" id="bkReplace" type="button">Replace this device's progress</button></div>
+            <p class="muted" id="bkInfo" role="status" style="font-size:14px"></p>
+          </div>
+        </details>
+        <details class="bkrestore"><summary>Start over</summary>
+          <div class="stack"><p class="muted" style="font-size:14px">Deletes every tick, quiz answer and study day on this device. It can't be undone unless you have a backup.</p>
+            <div class="row"><button class="btn danger" id="bkReset" type="button">Delete my progress</button><span class="muted" id="bkResetMsg" role="status" style="font-size:14px"></span></div></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ================= THIS WEEK ================= -->
+    <section class="view" data-view="today" id="v-today" hidden>
+      <div class="hero">
+        <div class="stack">
+          <div class="row"><span class="pill phase" id="tPhase">Phase</span><span class="pill num" id="tDates">dates</span></div>
+          <h1 id="tTitle">This week</h1>
+          <p class="muted" id="tGoal"></p>
+        </div>
+        <div class="count"><b class="num" id="tDays">0</b><span class="muted">core weeks to go</span></div>
+      </div>
+
+      <div class="card">
+        <div class="row" style="justify-content:space-between"><h3>Your route</h3><span class="muted" style="font-size:14px">Tap a week to open it</span></div>
+        <div class="route-wrap"><div class="route" id="route"></div><div class="route-flags" id="routeFlags"></div><div class="route-labels" id="routeLabels"></div></div>
+      </div>
+
+      <div class="card stack ph-orient" id="tWeekCard">
+        <div class="row" style="justify-content:space-between">
+          <h3>This week's checklist</h3>
+          <a href="#roadmap" id="tOpenWeek" style="font-size:14px;font-weight:700">Open in roadmap</a>
+        </div>
+        <div class="plain" id="tPlain"><span class="tag">In plain words</span><p></p></div>
+        <div class="row" id="tChapters"></div>
+        <ul class="tasks" id="tTasks"></ul>
+        <div id="tFinish"></div>
+        <div class="iq" id="tIq"><b>Interview Q</b><span></span></div>
+      </div>
+
+      <div class="stack">
+        <h2>Three exams, booked when you're ready</h2>
+        <div class="grid3" id="milestones"></div>
+        <p class="muted" style="font-size:14px">There are no fixed dates. Book an exam once you pass timed practice exams comfortably, about two weeks ahead so the date is real. Each costs US$200 (retake US$100). Schedule through the <a href="https://trailhead.salesforce.com/help?article=Scheduling-an-Exam" target="_blank" rel="noopener">official scheduling guide</a>.</p>
+      </div>
+
+      <div class="stack">
+        <h2>How to spend a study session</h2>
+        <div class="loop">
+          <div><span class="t">30–45 min</span><b>1. Watch</b><p>One chapter, at 1.25× speed. Pause and copy what they click into your own org.</p></div>
+          <div><span class="t">45–60 min</span><b>2. Do</b><p>The Trailhead module or the week's build task. Hands on keyboard beats another video.</p></div>
+          <div><span class="t">10 min</span><b>3. Explain</b><p>Say it out loud as if teaching a friend. If you stumble, that's your gap.</p></div>
+          <div><span class="t">10 min</span><b>4. Test</b><p>Answer the week's interview question, then ask an AI tutor to grade it.</p></div>
+        </div>
+        <p class="muted" style="font-size:14px">A week here is a unit of work, not a calendar week. At about 2 hours on weekdays and 4 on each weekend day (≈18 h) most fit in seven days, but take two whenever a topic needs it: understanding beats speed. Short on time? Skip the "deeper dive" videos, never the Trailhead modules or build tasks.</p>
+      </div>
+
+      <div class="card stack">
+        <h3>How the course works</h3>
+        <p>All 26 chapters are ready in the <a href="#course">Course</a>. Each one follows the same path: what to watch (with exact timestamps), an everyday analogy, flowcharts, the habit most 2-year developers get wrong, a worked example, a "missing-skill radar", interview questions and a 2-question quiz. The <a href="#videos">Video guide</a> splits both Jeet Singh masterclasses into their real chapters so you can tick them off one by one.</p>
+        <p>Three extra pages sit outside the timeline: <a href="#interview">Interview prep</a> (every question by module, answers on click, plus a quiz per module), <a href="#projects">Projects</a> (18 portfolio projects with steps, hints and a GitHub README template, in their own hours) and <a href="#explore">Beyond the exams</a> (MuleSoft, Tableau, Heroku, Slack and more for later).</p>
+        <p class="muted" style="font-size:14px">Stuck on something? Ask an AI tutor such as Claude, for example "explain Chapter 10 step 3 again" or "grade my Chapter 4 quiz answers".</p>
+      </div>
+    </section>
+
+    <!-- ================= ROADMAP ================= -->
+    <section class="view" data-view="roadmap" id="v-roadmap" hidden>
+      <div class="stack">
+        <span class="eyebrow">Self-paced · 31 core weeks + 4 optional MuleSoft weeks · no deadlines</span>
+        <h1>The roadmap</h1>
+        <p class="muted" style="max-width:68ch">Order matters. Admin comes first because every Apex question assumes you know objects, security and Flow. Developer comes next because Agentforce actions are Flows and Apex. Data 360 sits right before Agentforce because it's 20% of that exam. A week is a unit of work, not a calendar week: stay as long as a topic needs, and mark it finished when you can explain it. Tick items as you go; progress saves automatically.</p>
+      </div>
+      <div class="card">
+        <div class="route-wrap"><div class="route" id="route2"></div><div class="route-flags" id="routeFlags2"></div><div class="route-labels" id="routeLabels2"></div></div>
+      </div>
+      <div id="phases" class="stack" style="gap:34px"></div>
+    </section>
+
+    <!-- ================= LESSON 1 ================= -->
+    <section class="view ph-orient" data-view="ch-1" id="v-ch-1" hidden>
+      <div class="stack">
+        <div class="row"><span class="pill phase ph-orient">Chapter 1 · Week 0</span><span class="pill">Part A · Platform &amp; Admin</span><span class="pill">≈ 60 min with the lab</span><span class="pill">Admin · PD</span></div>
+        <h1>How Salesforce really works: orgs, metadata and multitenancy</h1>
+        <p class="muted" style="max-width:68ch">Everything later in this plan (security, governor limits, deployments, even why Agentforce needs a "trust layer") grows out of the three ideas on this page. Two years of working in an existing org usually teaches the buttons, not these ideas.</p>
+        <div data-slot="toc"></div>
+      </div>
+      <div data-slot="watch"></div>
+
+      <div class="lesson-sec" id="ch-1-analogy">
+        <h2><span class="n">1 · THE EVERYDAY VERSION</span>Salesforce is an apartment tower</h2>
+        <p>Picture one enormous apartment tower run by a single landlord. Thousands of companies each rent a flat. Everyone shares the plumbing, the lifts, the electricity and the security guard at the door. Nobody installs their own boiler.</p>
+        <p>Inside your flat, though, it's yours: you choose the furniture, paint the walls, add shelves and decide who gets a key. Three times a year the landlord renovates the whole building, and your flat gets the new lifts and wiring without you lifting a finger. Your furniture stays exactly where you put it.</p>
+        <p>There's one catch. Because everyone shares one water tank, the landlord limits how much water any single shower can use. Run the tap for too long and it cuts off, no matter how important your shower was.</p>
+        <div class="tablewrap">
+          <table class="map">
+            <thead><tr><th>In the tower</th><th>In Salesforce</th><th>Why it matters to you</th></tr></thead>
+            <tbody>
+              <tr><td>The tower</td><td>The Salesforce Platform, running on shared servers called instances (pods)</td><td>You never manage servers, patches or databases.</td></tr>
+              <tr><td>Your flat</td><td>Your <b>org</b>: one company's private slice of Salesforce</td><td>Each org has its own Id (starts with <code>00D</code>).</td></tr>
+              <tr><td>Floor plan and furniture</td><td><b>Metadata</b>: objects, fields, page layouts, flows, Apex, permissions</td><td>This is what you build and deploy.</td></tr>
+              <tr><td>Your belongings</td><td><b>Data</b>: the actual records (Accounts, Cases, your Property rows)</td><td>Data stays in each org. It does not travel with a deployment.</td></tr>
+              <tr><td>Three renovations a year</td><td>Releases: Spring, Summer, Winter</td><td>Features arrive automatically; certifications need a yearly maintenance module.</td></tr>
+              <tr><td>The water limit per shower</td><td><b>Governor limits</b> per transaction (for example 100 SOQL queries)</td><td>The reason "bulkify your code" exists. Week 12 is all about this.</td></tr>
+              <tr><td>Spare flats to practise in</td><td>Sandboxes, Developer Edition orgs, Trailhead Playgrounds</td><td>Never build directly in production.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="lesson-sec" id="ch-1-flow">
+        <h2><span class="n">2 · FLOWCHART</span>What happens when you open a record</h2>
+        <figure>
+          <svg viewBox="0 0 760 340" role="img" aria-label="Three company orgs send requests carrying their OrgId to one shared runtime. The runtime loads that org's metadata, reads only rows tagged with that OrgId from shared data tables, checks governor limits, and returns a page built for that org.">
+            <defs>
+              <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="dg-arrow"/></marker>
+              <marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="dg-arrow-m"/></marker>
+              <marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="dg-arrow-acc"/></marker>
+            </defs>
+            <!-- tenants -->
+            <rect x="16" y="30" width="140" height="58" rx="8" class="dg-box-2"/><text x="86" y="64" text-anchor="middle" class="dg-tb">Acme's org</text>
+            <rect x="16" y="141" width="140" height="58" rx="8" class="dg-box-2"/><text x="86" y="175" text-anchor="middle" class="dg-tb">Globex's org</text>
+            <rect x="16" y="252" width="140" height="58" rx="8" class="dg-acc"/><text x="86" y="286" text-anchor="middle" class="dg-tacc">Your Dev org</text>
+            <!-- requests -->
+            <line x1="156" y1="59" x2="258" y2="59" class="dg-line" marker-end="url(#ah)"/>
+            <line x1="156" y1="170" x2="258" y2="170" class="dg-line" marker-end="url(#ah)"/>
+            <line x1="156" y1="272" x2="258" y2="272" class="dg-accline" marker-end="url(#aha)"/>
+            <text x="208" y="161" text-anchor="middle" class="dg-ts">request + OrgId</text>
+            <!-- runtime -->
+            <rect x="262" y="30" width="190" height="280" rx="10" class="dg-box"/>
+            <text x="357" y="92" text-anchor="middle" class="dg-tb">Shared runtime</text>
+            <text x="357" y="114" text-anchor="middle" class="dg-t">Apex · Flow · page engine</text>
+            <text x="357" y="133" text-anchor="middle" class="dg-ts">the same code for every org</text>
+            <rect x="276" y="168" width="162" height="62" rx="7" class="dg-band"/>
+            <text x="357" y="194" text-anchor="middle" class="dg-tband">Governor limits</text>
+            <text x="357" y="214" text-anchor="middle" class="dg-ts">checked per transaction</text>
+            <!-- stores -->
+            <rect x="590" y="40" width="154" height="90" rx="8" class="dg-box-2"/>
+            <text x="667" y="70" text-anchor="middle" class="dg-tb">Metadata</text>
+            <text x="667" y="92" text-anchor="middle" class="dg-ts">objects · fields · layouts</text>
+            <text x="667" y="110" text-anchor="middle" class="dg-ts">flows · Apex — per org</text>
+            <rect x="590" y="210" width="154" height="90" rx="8" class="dg-box-2"/>
+            <text x="667" y="240" text-anchor="middle" class="dg-tb">Data</text>
+            <text x="667" y="262" text-anchor="middle" class="dg-ts">shared tables; every</text>
+            <text x="667" y="280" text-anchor="middle" class="dg-ts">row stamped with OrgId</text>
+            <line x1="452" y1="85" x2="586" y2="85" class="dg-line" marker-end="url(#ah)"/>
+            <text x="519" y="76" text-anchor="middle" class="dg-ts">① load blueprint</text>
+            <line x1="452" y1="255" x2="586" y2="255" class="dg-line" marker-end="url(#ah)"/>
+            <text x="519" y="246" text-anchor="middle" class="dg-ts">② only your rows</text>
+            <!-- response -->
+            <line x1="262" y1="296" x2="160" y2="296" class="dg-dash" marker-end="url(#ahm)"/>
+            <text x="209" y="328" text-anchor="middle" class="dg-ts">③ page built for you</text>
+          </svg>
+          <figcaption>Every org runs on the same shared code. "Your org" is really two things: your blueprint (metadata) and rows tagged with your OrgId (data). Because the runtime is shared, it meters every transaction. That meter is what you'll know as governor limits.</figcaption>
+        </figure>
+
+        <h3>And where do changes get built?</h3>
+        <figure>
+          <svg viewBox="0 0 760 310" role="img" aria-label="Changes are built in a Developer sandbox and deployed forward through Partial Copy and Full sandboxes into Production; deployments carry metadata only. Refreshes copy production back into sandboxes. A Developer Edition or Trailhead Playground is a separate personal lab.">
+            <defs>
+              <marker id="bh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="dg-arrow"/></marker>
+              <marker id="bhm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="dg-arrow-m"/></marker>
+            </defs>
+            <line x1="91" y1="56" x2="676" y2="56" class="dg-line" marker-end="url(#bh)"/>
+            <text x="383" y="44" text-anchor="middle" class="dg-t">deploy → metadata moves forward (objects, fields, flows, Apex)</text>
+            <rect x="16" y="76" width="150" height="76" rx="8" class="dg-box-2"/>
+            <text x="91" y="104" text-anchor="middle" class="dg-tb">Developer sandbox</text>
+            <text x="91" y="124" text-anchor="middle" class="dg-ts">metadata only</text>
+            <text x="91" y="140" text-anchor="middle" class="dg-ts">refresh: every day</text>
+            <rect x="212" y="76" width="150" height="76" rx="8" class="dg-box-2"/>
+            <text x="287" y="104" text-anchor="middle" class="dg-tb">Partial Copy</text>
+            <text x="287" y="124" text-anchor="middle" class="dg-ts">+ sample of data</text>
+            <text x="287" y="140" text-anchor="middle" class="dg-ts">refresh: 5 days</text>
+            <rect x="408" y="76" width="150" height="76" rx="8" class="dg-box-2"/>
+            <text x="483" y="104" text-anchor="middle" class="dg-tb">Full sandbox</text>
+            <text x="483" y="124" text-anchor="middle" class="dg-ts">+ all data</text>
+            <text x="483" y="140" text-anchor="middle" class="dg-ts">refresh: 29 days</text>
+            <rect x="604" y="76" width="140" height="76" rx="8" class="dg-acc"/>
+            <text x="674" y="104" text-anchor="middle" class="dg-tacc">Production</text>
+            <text x="674" y="124" text-anchor="middle" class="dg-ts">real users</text>
+            <text x="674" y="140" text-anchor="middle" class="dg-ts">real data</text>
+            <line x1="166" y1="114" x2="208" y2="114" class="dg-line" marker-end="url(#bh)"/>
+            <line x1="362" y1="114" x2="404" y2="114" class="dg-line" marker-end="url(#bh)"/>
+            <line x1="558" y1="114" x2="600" y2="114" class="dg-line" marker-end="url(#bh)"/>
+            <line x1="674" y1="176" x2="95" y2="176" class="dg-dash" marker-end="url(#bhm)"/>
+            <text x="383" y="198" text-anchor="middle" class="dg-ts">refresh ← copies production down into a sandbox</text>
+            <rect x="16" y="230" width="300" height="62" rx="8" class="dg-dot"/>
+            <text x="166" y="256" text-anchor="middle" class="dg-tb">Developer Edition / Playground</text>
+            <text x="166" y="276" text-anchor="middle" class="dg-ts">your own lab · linked to no company's production</text>
+            <text x="744" y="256" text-anchor="end" class="dg-tacc">Built in a sandbox, deployed to production</text>
+            <text x="744" y="276" text-anchor="end" class="dg-t">→ production generates a brand-new Id</text>
+          </svg>
+          <figcaption>Deployments carry metadata, never records. Anything you create in a sandbox (a record type, a queue, a user) is born again in production with an Id that production chooses. Keep that sentence in mind for the next section.</figcaption>
+        </figure>
+      </div>
+
+      <div class="lesson-sec" id="ch-1-gap">
+        <h2><span class="n">3 · 2-YEAR DEVELOPER GAP CHECK</span>"My org is just a database with a UI"</h2>
+        <p>Developers who learned Salesforce by maintaining an existing org usually copy patterns that work there, without knowing which parts are <b>metadata</b> (they travel with a deployment and are the same in every org) and which are <b>data</b> (created separately in each org). The tell-tale symptom is a hard-coded Id: it passes every test in the sandbox and fails in production.</p>
+        <div class="vs">
+          <div class="bad">
+            <span class="lab">Anti-pattern</span>
+            <pre class="code"><span class="c">// Record type Id copied from the sandbox URL bar.</span>
+<span class="c">// Ids are DATA: production will generate a different one.</span>
+<span class="k">Id</span> residentialId = <span class="s">'0125g00000AbCdE'</span>;
+
+<span class="k">if</span> (UserInfo.getProfileId() == <span class="s">'00e5g000001XyZ1'</span>) {
+  <span class="c">// profile Ids differ per org too</span>
+}
+
+Property__c p = <span class="k">new</span> Property__c(
+  Name = <span class="s">'Sea View Flat'</span>,
+  RecordTypeId = residentialId
+);
+<span class="k">insert</span> p;  <span class="c">// fine in sandbox, error in production</span></pre>
+          </div>
+          <div class="good">
+            <span class="lab">Best practice</span>
+            <pre class="code"><span class="c">// Ask the org at runtime using the DeveloperName.</span>
+<span class="c">// DeveloperName is METADATA: identical in every org.</span>
+<span class="k">Id</span> residentialId = Schema.SObjectType.Property__c
+  .getRecordTypeInfosByDeveloperName()
+  .get(<span class="s">'Residential'</span>)
+  .getRecordTypeId();   <span class="c">// no SOQL used</span>
+
+<span class="c">// Permission checks: test the permission, not the profile.</span>
+<span class="k">if</span> (FeatureManagement.checkPermission(<span class="s">'Approve_Discounts'</span>)) {
+  <span class="c">// custom permission travels as metadata</span>
+}
+
+Property__c p = <span class="k">new</span> Property__c(
+  Name = <span class="s">'Sea View Flat'</span>,
+  RecordTypeId = residentialId
+);
+<span class="k">insert</span> p;  <span class="c">// works in every org</span></pre>
+          </div>
+        </div>
+        <div class="tablewrap">
+          <table class="map ttable">
+            <thead><tr><th>Thing</th><th>Metadata?</th><th>Same Id in every org?</th></tr></thead>
+            <tbody>
+              <tr><td>Object and field API names (<code>Property__c</code>, <code>Price__c</code>)</td><td class="yes">yes</td><td class="yes">name is stable</td></tr>
+              <tr><td>Record type <code>DeveloperName</code>, custom permissions, flows, Apex</td><td class="yes">yes</td><td class="yes">name is stable</td></tr>
+              <tr><td>Custom Metadata Type records (great for config values)</td><td class="yes">yes</td><td class="yes">name is stable</td></tr>
+              <tr><td>Record Ids, user Ids, record type Ids, profile Ids</td><td class="no">no</td><td class="no">differ</td></tr>
+              <tr><td>Custom Setting values, business records</td><td class="no">no (data)</td><td class="no">differ</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note ph-orient"><b>Rule of thumb:</b> refer to configuration by its name, never by its Id. Store tunable values (thresholds, mappings, routing) in Custom Metadata so they deploy with your code.</div>
+      </div>
+
+      <div class="lesson-sec" id="ch-1-example">
+        <h2><span class="n">4 · END-TO-END EXAMPLE</span>Build your first lab: a Property tracker</h2>
+        <p><b>Business case:</b> a small real-estate agency wants to track the properties it sells. You'll build it in your free Developer Edition org, then prove to yourself which parts are metadata and which are data.</p>
+        <ol class="steps">
+          <li><div><b>Get your lab.</b> Sign up at <a href="https://developer.salesforce.com/signup" target="_blank" rel="noopener">developer.salesforce.com/signup</a>. The username must look like an email and be unique across all of Salesforce (for example <code>yourname@sf-lab.dev</code>); the email field must be a real inbox for the activation link.</div></li>
+          <li><div><b>Create the object.</b> Setup → Object Manager → Create → Custom Object. Label <code>Property</code>, plural <code>Properties</code>, tick "Launch New Custom Tab Wizard". Notice the API name: <code>Property__c</code>. The <code>__c</code> suffix marks anything custom.</div></li>
+          <li><div><b>Add fields.</b> Price (Currency) → <code>Price__c</code> · Bedrooms (Number) → <code>Bedrooms__c</code> · City (Text) → <code>City__c</code> · Status (Picklist: Available, Under Offer, Sold) → <code>Status__c</code>.</div></li>
+          <li><div><b>Add two record types.</b> Object Manager → Property → Record Types → New: <code>Residential</code> and <code>Commercial</code>. Open one and read its Record Type Name (the DeveloperName). That name is what your code will use.</div></li>
+          <li><div><b>Create two records</b> from the Properties tab and look at the browser's address bar: <code>/lightning/r/Property__c/a01…/view</code>. The first three characters are the key prefix for your object. Yours may differ from a friend's org. That's the whole lesson in three characters.</div></li>
+          <li><div><b>Query it.</b> Developer Console (gear icon → Developer Console) → Query Editor:
+            <pre class="code"><span class="k">SELECT</span> Id, Name, Price__c, Status__c, RecordType.DeveloperName
+<span class="k">FROM</span> Property__c
+<span class="k">ORDER BY</span> CreatedDate <span class="k">DESC</span></pre></div></li>
+          <li><div><b>Run this Apex.</b> Debug → Open Execute Anonymous Window, tick "Open Log", run, then tick "Debug Only" in the log.
+            <pre class="code"><span class="c">// Lesson 1 lab — read every comment, then run it.</span>
+
+<span class="c">// 1) Which flat am I in? Every org has its own Id (prefix 00D).</span>
+System.debug(<span class="s">'Org Id   : '</span> + UserInfo.getOrganizationId());
+
+<span class="c">// 2) What kind of org is this? Organization is a standard object.</span>
+Organization org = [<span class="k">SELECT</span> Name, OrganizationType, IsSandbox, InstanceName
+                    <span class="k">FROM</span> Organization <span class="k">LIMIT</span> 1];
+System.debug(<span class="s">'Edition  : '</span> + org.OrganizationType);  <span class="c">// e.g. Developer Edition</span>
+System.debug(<span class="s">'Sandbox? : '</span> + org.IsSandbox);
+System.debug(<span class="s">'Pod      : '</span> + org.InstanceName);      <span class="c">// the shared "tower" you live in</span>
+
+<span class="c">// 3) Look up the record type by DeveloperName (metadata), never by Id (data).</span>
+<span class="k">Id</span> residentialId = Schema.SObjectType.Property__c
+    .getRecordTypeInfosByDeveloperName()
+    .get(<span class="s">'Residential'</span>)
+    .getRecordTypeId();
+
+<span class="c">// 4) Insert a record. The Id you get back exists only in THIS org.</span>
+Property__c p = <span class="k">new</span> Property__c(
+    Name         = <span class="s">'Sea View Flat'</span>,
+    Price__c     = 250000,
+    Bedrooms__c  = 2,
+    City__c      = <span class="s">'Pune'</span>,
+    Status__c    = <span class="s">'Available'</span>,
+    RecordTypeId = residentialId
+);
+<span class="k">insert</span> p;
+System.debug(<span class="s">'New Id   : '</span> + p.Id + <span class="s">'  (first 3 chars = key prefix)'</span>);
+
+<span class="c">// 5) The water meter: how much of this transaction's quota did we use?</span>
+System.debug(<span class="s">'SOQL     : '</span> + Limits.getQueries() + <span class="s">' / '</span> + Limits.getLimitQueries());          <span class="c">// 1 / 100</span>
+System.debug(<span class="s">'DML      : '</span> + Limits.getDmlStatements() + <span class="s">' / '</span> + Limits.getLimitDmlStatements()); <span class="c">// 1 / 150</span></pre></div></li>
+          <li><div><b>Notice what you just proved.</b> The Schema call in step 3 used zero SOQL queries, the Organization query used one, and the new record's Id was invented by your org. If you deployed this object to another org, the object, fields and record types would arrive; the Sea View Flat would not.</div></li>
+        </ol>
+      </div>
+
+      <div data-slot="radar"></div>
+
+      <div data-slot="iq"></div>
+
+      <div class="lesson-sec" id="ch-1-quiz">
+        <h2><span class="n">7 · MINI-QUIZ</span>Two scenario questions</h2>
+        <p class="muted">Pick an answer and lock it in before you see the explanation. Your answers are saved. You can also just reply to me in chat with "1-?, 2-?" and your reasoning.</p>
+        <div class="quiz" data-quiz="1"></div>
+      </div>
+
+      <div data-slot="res"></div>
+      <div data-slot="foot"></div>
+    </section>
+
+    <!-- ================= COURSE ================= -->
+    <section class="view" data-view="course" id="v-course" hidden>
+      <div class="stack">
+        <span class="eyebrow">26 chapters · 7 parts · written for a beginner</span>
+        <h1>The course</h1>
+        <p class="muted" style="max-width:68ch">Read the chapters in order; each one assumes the ones before it. Every chapter has the same eight stops, so you always know where you are: <b>watch</b> (exact video timestamps) → <b>everyday analogy</b> → <b>flowchart</b> → <b>2-year developer gap check</b> → <b>worked example</b> → <b>missing-skill radar</b> → <b>interview corner</b> → <b>2-question quiz</b>.</p>
+      </div>
+      <div class="stats3" id="courseStats"></div>
+      <div id="courseMap"></div>
+      <div class="card stack" id="jobSkills"></div>
+      <div id="courseParts" class="stack" style="gap:34px"></div>
+    </section>
+
+    <!-- ================= VIDEO GUIDE ================= -->
+    <section class="view" data-view="videos" id="v-videos" hidden>
+      <div class="stack">
+        <span class="eyebrow">Real chapter timestamps, checked against YouTube in Nov 2026</span>
+        <h1>Video guide</h1>
+        <p class="muted" style="max-width:68ch">Your two spine videos, split into their 74 real chapters and mapped to the course. Tap a timestamp to open YouTube at that exact moment; tick each chapter when you've watched it (ticks here and in the chapters stay in sync). The real running times are 11:01:18 and 7:39:41, slightly shorter than the 11:15 and 7:55 in your notes file.</p>
+        <div class="row"><a class="btn ghost" href="#vg-a">Admin Masterclass</a><a class="btn ghost" href="#vg-d">Developer Masterclass</a><a class="btn ghost" href="#vg-gaps">What they don't cover</a><a class="btn ghost" href="#vg-shelf">Video for every tool</a></div>
+      </div>
+      <div id="vidList" class="stack" style="gap:22px"></div>
+      <div class="stack" id="vg-gaps">
+        <h2>What the two masterclasses don't cover</h2>
+        <p class="muted" style="max-width:68ch">They're excellent for admin setup, data, security, Apex, triggers and async. Everything below comes from other videos, Trailhead and the chapters in this course.</p>
+        <div class="card" id="gapTable"></div>
+      </div>
+      <div class="stack" id="vg-shelf">
+        <h2>A video for every tool and skill</h2>
+        <p class="muted" style="max-width:68ch">Postman, APIs, debugging, testing, bulkification, async, LWC, integration, Slack, MuleSoft, OmniStudio, Agentforce. Each was checked to exist on YouTube with the title and channel shown.</p>
+        <div class="shelves" id="shelf"></div>
+      </div>
+    </section>
+
+    <!-- ================= INTERVIEW PREP ================= -->
+    <section class="view" data-view="interview" id="v-interview" hidden>
+      <div class="stack">
+        <span class="eyebrow">Every chapter's questions, grouped by module · answers stay hidden until you click</span>
+        <h1>Interview prep</h1>
+        <p class="muted" style="max-width:68ch">Answer each question out loud first, then open it to check. Tick <b>I can answer this</b> when you could explain it to an interviewer without notes; hide those to focus on the rest. Each module ends with a scenario quiz.</p>
+      </div>
+      <div class="tabs" id="ivTabs" role="tablist"></div>
+      <div id="ivBody" class="stack" style="gap:22px"></div>
+      <div class="grid2">
+        <div class="card stack"><h3>How to answer well</h3><ul class="links">
+          <li><span><b>Scenario questions:</b> restate the goal, name 2 options, pick one and say why (the trade-off), mention one risk.</span></li>
+          <li><span><b>"Tell me about a time" questions:</b> STAR: Situation, Task, Action (what <i>you</i> did), Result with a number.</span></li>
+          <li><span><b>Don't know?</b> Say how you'd find out (docs, a quick test in a sandbox), then reason from what you do know.</span></li>
+          <li><span><b>Code questions:</b> think aloud, start bulk-safe, and mention tests and security before you're asked.</span></li></ul></div>
+        <div class="card stack"><h3>Mock interview with Claude</h3><p class="muted" style="font-size:14px">Paste this into an AI assistant such as Claude whenever you want practice:</p>
+          <pre class="code">Interview me for a Salesforce Developer role.
+Ask one question at a time from the Developer module,
+mixing core, intermediate and senior. Wait for my answer,
+then grade it (1-5), show a model answer, and move on.
+After 8 questions, list my weakest topics.</pre></div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="view" data-view="projects" id="v-projects" hidden>
+      <div class="stack">
+        <span class="eyebrow">Optional · separate hours · not counted in the weekly plan</span>
+        <h1>Portfolio projects</h1>
+        <p class="muted" style="max-width:68ch">Real business problems to build, put on GitHub and talk about in interviews. Each project gives you the brief, what to ship, step-by-step instructions with hidden hints, acceptance criteria, stretch goals, a README template and the one-paragraph pitch.</p>
+      </div>
+      <div class="stats3" id="prStats"></div>
+      <div class="note ph-orient" id="prPicks"></div>
+      <div class="card stack"><h3>Difficulty levels</h3><div class="lvlkey" id="prLevels"></div></div>
+      <div class="chips" id="prFilter" role="group" aria-label="Filter projects"></div>
+      <div class="pgrid" id="prList"></div>
+      <div class="card stack"><h3>Before you publish any project to GitHub</h3><ul class="links">
+        <li><span>Create the project with <code>sf project generate</code> so the repo has the standard layout reviewers expect.</span></li>
+        <li><span>Never commit secrets: keys, client secrets, passwords, <code>.sf/</code> and <code>.sfdx/</code> folders, or <code>server.key</code>. Check <code>.gitignore</code> before your first push.</span></li>
+        <li><span>Use fake data only (generators such as Mockaroo); never a real customer's or employer's data or code.</span></li>
+        <li><span>Include screenshots or a short GIF, a diagram, and a "Run it yourself" section that works on a fresh Developer Edition or scratch org.</span></li>
+        <li><span>Write small commits with clear messages; reviewers do read history.</span></li></ul></div>
+    </section>
+
+    <!-- ================= BEYOND THE EXAMS ================= -->
+    <section class="view" data-view="explore" id="v-explore" hidden>
+      <div class="stack">
+        <span class="eyebrow">Optional · good to learn after the core plan · every link checked in Nov 2026</span>
+        <h1>Beyond the exams</h1>
+        <p class="muted" style="max-width:68ch">Technologies that make you more valuable once the three certifications are done. None of this is on your exams. Each card says what it is, why it matters for your career, where to start, and the videos, Trailhead content and certification to follow.</p>
+      </div>
+      <div class="xgrid" id="xList"></div>
+      <div class="stack"><h2>What to certify next</h2><p class="muted">The first three steps; the full roadmap, including the MuleSoft path, is on the <a href="#certs-next">Certifications page</a>.</p><div class="card"><ul class="ladder" id="xCerts"></ul></div></div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section class="view" data-view="certs" id="v-certs" hidden>
+      <div class="stack">
+        <span class="eyebrow">Facts from the official exam guides (2026)</span>
+        <h1>Certifications</h1>
+        <p class="muted" style="max-width:68ch">All three exams have the same shape: 60 scored multiple-choice questions plus up to 5 unscored, 105 minutes, proctored online or at a test centre, no notes. The bars below are drawn to scale, so the longest bar is where most of your marks come from.</p>
+      </div>
+      <div id="certList" class="stack" style="gap:22px"></div>
+      <div class="stack" id="certs-next" style="gap:14px"></div>
+    </section>
+
+    <!-- ================= TRAILHEAD ================= -->
+    <section class="view" data-view="trailhead" id="v-trailhead" hidden>
+      <div class="stack">
+        <span class="eyebrow">Free, hands-on, checked automatically</span>
+        <h1>Trailhead plan</h1>
+        <p class="muted" style="max-width:68ch">Trailhead is Salesforce's free learning site. Modules teach a topic and then check your work in a real org. Superbadges give you a business problem with no step-by-step help; they're the closest thing to real work and look good on a résumé.</p>
+      </div>
+
+      <div class="card stack">
+        <h3>Set up once</h3>
+        <ol class="steps">
+          <li><div><b>Create a Trailhead account</b> at <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener">trailhead.salesforce.com</a> with a personal email, so your badges follow you from job to job.</div></li>
+          <li><div><b>Understand your two practice orgs.</b> A <i>Trailhead Playground</i> is created for you and is where module challenges get checked (you can make more). Your <i>Developer Edition</i> org is your long-lived lab for the weekly build tasks. Learn to manage both in <a href="https://trailhead.salesforce.com/content/learn/modules/trailhead_playground_management" target="_blank" rel="noopener">Trailhead Playground Management</a>.</div></li>
+          <li><div><b>Bookmark the three credential pages</b>: <a href="https://trailhead.salesforce.com/credentials/administrator" target="_blank" rel="noopener">Platform Administrator</a>, <a href="https://trailhead.salesforce.com/credentials/platformdeveloperi" target="_blank" rel="noopener">Platform Developer</a>, <a href="https://trailhead.salesforce.com/credentials/agentforcespecialist" target="_blank" rel="noopener">Agentforce Specialist</a>.</div></li>
+        </ol>
+      </div>
+
+      <div class="stack">
+        <h2>Trails, in the order you'll use them</h2>
+        <div class="card"><ul class="ladder" id="trailLadder"></ul></div>
+      </div>
+
+      <div class="stack">
+        <h2>Superbadge ladder</h2>
+        <div class="note ph-ai"><b>Skip outdated advice:</b> the Advanced Apex Specialist and Lightning Web Components Specialist superbadges were retired on Oct 1, 2025. Older blog posts and videos still recommend them.</div>
+        <div class="card"><ul class="ladder" id="sbLadder"></ul></div>
+      </div>
+
+      <div class="stack">
+        <h2>Agentblazer status</h2>
+        <p class="muted" style="max-width:68ch">The official exam guide for Agentforce Specialist recommends earning Agentblazer status as preparation. It has three levels, each a trail that builds on the last.</p>
+        <div class="grid3">
+          <div class="ms ph-ai"><span class="d">Week 25</span><b><a href="https://trailhead.salesforce.com/content/learn/trails/become-an-agentblazer-champion-2026" target="_blank" rel="noopener">Champion 2026</a></b><span class="muted" style="font-size:14px">What agents are; first look at the new Agentforce Builder.</span></div>
+          <div class="ms ph-ai"><span class="d">Week 26</span><b><a href="https://trailhead.salesforce.com/content/learn/trails/become-an-agentblazer-innovator-2026" target="_blank" rel="noopener">Innovator 2026</a></b><span class="muted" style="font-size:14px">Customize and deploy trusted agents (~18 h of content).</span></div>
+          <div class="ms ph-ai"><span class="d">Week 28 · stretch</span><b><a href="https://trailhead.salesforce.com/content/learn/trails/become-an-agentblazer-legend-2026" target="_blank" rel="noopener">Legend 2026</a></b><span class="muted" style="font-size:14px">Prompts, Data 360, Slack and developer tooling for agents.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LIBRARY ================= -->
+    <section class="view" data-view="library" id="v-library" hidden>
+      <div class="stack">
+        <span class="eyebrow">Every link here was checked in Nov 2026</span>
+        <h1>Library</h1>
+        <p class="muted" style="max-width:68ch">You don't need everything here. The roadmap already picks the right video and article for each week. Use this page when a topic still feels fuzzy and you want a second explanation.</p>
+      </div>
+
+      <div class="stack">
+        <h2>Your teachers on YouTube</h2>
+        <div class="grid2" id="teachers"></div>
+      </div>
+
+      <div class="stack">
+        <h2>Articles and blogs</h2>
+        <div class="card"><ul class="links" id="articles"></ul></div>
+      </div>
+
+      <div class="stack">
+        <h2>Official documentation</h2>
+        <p class="muted" style="max-width:68ch">Exam questions are written from these. When two blogs disagree, the docs win.</p>
+        <div class="card"><ul class="links" id="docs"></ul></div>
+      </div>
+
+      <div class="grid2">
+        <div class="stack"><h2>Tools to install</h2><div class="card"><ul class="links" id="tools"></ul></div></div>
+        <div class="stack"><h2>Sample code to read</h2><div class="card"><ul class="links" id="code"></ul></div></div>
+      </div>
+
+      <div class="stack">
+        <h2>Papers, for the AI weeks</h2>
+        <p class="muted" style="max-width:68ch">Optional. Agentforce's reasoning loop and its grounding both come from ideas in these two papers. Reading the abstracts and diagrams is enough to talk about them confidently in an interview.</p>
+        <div class="card"><ul class="links" id="papers"></ul></div>
+      </div>
+    </section>
+    <footer class="foot" id="siteFoot"></footer>
+  </main>
+</div>
