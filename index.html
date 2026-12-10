@@ -144,7 +144,10 @@ main{min-width:0;padding:clamp(20px,3vw,36px) max(clamp(16px,3.2vw,40px),env(saf
 .route-flags{display:grid;grid-template-columns:repeat(35,minmax(0,1fr));gap:2px;margin-top:2px}
 .route-flags span{font:700 10px var(--f-mono);color:var(--ink);text-align:center;white-space:nowrap}
 .route-wrap{padding-top:18px}
-@media (max-width:700px){.route a{font-size:0}.route a.now{font-size:9px}}
+.route-wrap{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;padding-bottom:6px}
+.route-wrap>div{min-width:var(--route-min,0px)}
+.route-hint{display:none;font-size:13px;color:var(--muted)}
+@media (max-width:760px){.route-hint{display:block}}
 @media (max-width:560px){.route-labels span{font-size:9px}.route-flags span{font-size:8px}}
 .route a.opt{opacity:.75;background-image:repeating-linear-gradient(135deg,transparent 0 3px,color-mix(in srgb,var(--ph) 18%,transparent) 3px 5px)}
 .route a.past.opt{opacity:1}
@@ -171,7 +174,9 @@ main{min-width:0;padding:clamp(20px,3vw,36px) max(clamp(16px,3.2vw,40px),env(saf
 
 /* ---------- task list ---------- */
 .tasks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
-.task{position:relative;display:grid;grid-template-columns:28px 92px minmax(0,1fr) auto;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.task{position:relative;display:grid;grid-template-columns:28px 96px minmax(0,1fr) auto;grid-template-areas:"box type what mins";column-gap:12px;row-gap:2px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.task>.box{grid-area:box}.task>.type,.task>.ts{grid-area:type}.task>.what,.task>.fl{grid-area:what}.task>.mins{grid-area:mins}
+.task .type{align-self:start;line-height:20px;padding-top:2px!important}
 .task:first-child{border-top:0}
 .task input{position:absolute;opacity:0;width:1px;height:1px}
 .task .box{width:22px;height:22px;border:2px solid var(--line);border-radius:6px;display:grid;place-items:center;cursor:pointer;margin-top:1px;background:var(--surface);transition:background .15s,border-color .15s}
@@ -179,8 +184,9 @@ main{min-width:0;padding:clamp(20px,3vw,36px) max(clamp(16px,3.2vw,40px),env(saf
 .task input:checked+.box{background:var(--accent);border-color:var(--accent)}
 .task input:checked+.box svg{opacity:1}
 .task input:focus-visible+.box{outline:2px solid var(--accent);outline-offset:2px}
-.task .type{display:inline-flex;align-items:center;gap:5px;font:600 11px var(--f-mono);letter-spacing:.03em;color:var(--muted);text-transform:uppercase;padding-top:3px;white-space:nowrap}
+.task .type{display:inline-flex;flex-direction:row;align-items:center;gap:5px;font:600 11px var(--f-mono);letter-spacing:.03em;color:var(--muted);text-transform:uppercase;padding-top:3px;white-space:nowrap}
 .task .type svg{width:14px;height:14px;flex:none}
+.task .type,.reslist .type{border:0;border-radius:0;background:none;padding-inline:0}
 .task .type.super,.task .type.exam{color:var(--ph)}
 .task .what{min-width:0}
 .task .what a,.task .what span.l{font-weight:700;color:var(--ink);text-decoration:none}
@@ -188,7 +194,7 @@ main{min-width:0;padding:clamp(20px,3vw,36px) max(clamp(16px,3.2vw,40px),env(saf
 .task .what small{display:block;color:var(--muted);font-size:14px;line-height:1.45}
 .task .mins{font:600 12px var(--f-mono);color:var(--muted);padding-top:3px;white-space:nowrap}
 .task.done .what a,.task.done .what span.l{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
-@media (max-width:560px){.task{grid-template-columns:28px minmax(0,1fr) auto}.task .type{grid-column:2;grid-row:1}.task .what{grid-column:2;grid-row:2}.task .mins{grid-column:3;grid-row:1}}
+@media (max-width:600px){.task{grid-template-columns:28px minmax(0,1fr) auto;grid-template-areas:"box type mins" "box what what"}}
 
 /* ---------- roadmap weeks ---------- */
 .phase-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:6px;border-bottom:2px solid var(--ph)}
@@ -342,7 +348,7 @@ a.pill{text-decoration:none}
 .ts{justify-self:start;font:700 12px var(--f-mono);color:var(--accent);text-decoration:none;background:var(--accent-soft);padding:3px 7px;border-radius:6px;margin-top:1px}
 .ts:hover{text-decoration:underline}
 .task.vrow .what span.l{font-weight:700}
-@media (max-width:560px){.task.vrow{grid-template-columns:28px minmax(0,1fr) auto}.task.vrow .ts{grid-column:2;grid-row:1}.task.vrow .what{grid-column:2;grid-row:2}.task.vrow .mins{grid-column:3;grid-row:1}}
+
 .xvl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .xvl li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:10px;align-items:start;padding:8px 0;border-top:1px solid var(--line)}
 .xvl li:first-child{border-top:0}
@@ -359,13 +365,13 @@ a.pill{text-decoration:none}
 .reslist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .reslist li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid var(--line);align-items:start}
 .reslist li:first-child{border-top:0}
-.reslist .type{display:inline-flex;align-items:center;gap:5px;font:600 11px var(--f-mono);letter-spacing:.03em;color:var(--muted);text-transform:uppercase;padding-top:3px}
+.reslist .type{display:inline-flex;flex-direction:row;align-items:center;gap:5px;font:600 11px var(--f-mono);letter-spacing:.03em;color:var(--muted);text-transform:uppercase;padding-top:3px}
 .reslist .type svg{width:14px;height:14px;flex:none}
 .reslist a{font-weight:700;color:var(--ink);text-decoration:none}
 .reslist a:hover{color:var(--accent);text-decoration:underline}
 .reslist small{display:block;color:var(--muted);font-size:14px}
 @media (max-width:520px){.reslist li{grid-template-columns:minmax(0,1fr)}}
-.task.finish{grid-template-columns:28px minmax(0,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:14px 16px;align-items:center}
+.task.finish{grid-template-columns:28px minmax(0,1fr);grid-template-areas:"box what";border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:14px 16px;align-items:center}
 .task.finish .fl{cursor:pointer;display:flex;flex-direction:column}
 .task.finish .fl b{font-family:var(--f-display);font-size:17px}
 .task.finish .fl small{color:var(--muted);font-size:13.5px}
@@ -454,7 +460,7 @@ details.qa:has(.conf input:checked) summary .qt::after{content:" ✓";color:var(
 .pprog{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;font-size:12px;margin-top:auto}
 .pprog .bar>i{background:var(--good)}
 .psteps{list-style:none;margin:0;padding:0!important;display:flex;flex-direction:column}
-.task.pstep{grid-template-columns:28px minmax(0,1fr);padding:14px 0;max-width:none!important}
+.task.pstep{grid-template-columns:28px minmax(0,1fr);grid-template-areas:"box what";padding:14px 0;max-width:none!important}
 .task.pstep .what{display:flex;flex-direction:column;gap:8px}
 .task.pstep .what b{font-family:var(--f-display);font-size:17px}
 .task.pstep .what p{color:var(--ink);font-size:15px;max-width:72ch}
@@ -500,28 +506,28 @@ details.hint p{margin-top:6px;font-size:14.5px;color:var(--muted)!important}
 .hstats b{font-family:var(--f-display);font-size:28px;font-weight:800;line-height:1;color:var(--accent);white-space:nowrap}
 .hstats span{font-size:13px;color:var(--muted);line-height:1.3}
 @media (max-width:760px){.hhero{grid-template-columns:minmax(0,1fr)}}
-.trail{width:100%;min-height:200px}
-.trail svg{display:block;max-width:100%;height:auto;overflow:visible}
-.trail .road{fill:none;stroke:color-mix(in srgb,var(--line) 70%,var(--surface-2));stroke-width:10;stroke-linecap:round}
-.trail .road.opt{stroke:var(--line);stroke-width:5;stroke-dasharray:1 9}
-.trail .seg{fill:none;stroke:var(--ph);stroke-width:5;stroke-linecap:round}
-.trail .stop{cursor:pointer}
-.trail .stop .dot{fill:var(--surface);stroke:var(--ph);stroke-width:2.5}
-.trail .stop text{font:700 12px var(--f-mono);fill:var(--ph);text-anchor:middle;dominant-baseline:central;pointer-events:none}
-.trail .stop.done .dot{fill:var(--ph)}
-.trail .stop.done text{fill:var(--surface)}
-.trail .stop.opt .dot{stroke-dasharray:3 3}
-.trail .stop:hover .dot,.trail .stop:focus .dot{stroke-width:4}
-.trail .stop:focus{outline:none}
-.trail .ring{fill:none;stroke:var(--ink);stroke-width:2}
-.trail .pulse{fill:none;stroke:var(--ph);stroke-width:3;transform-box:fill-box;transform-origin:center;animation:trailpulse 2.4s ease-out infinite}
+.trailmap{width:100%;min-height:200px}
+.trailmap svg{display:block;max-width:100%;height:auto;overflow:visible}
+.trailmap .road{fill:none;stroke:color-mix(in srgb,var(--line) 70%,var(--surface-2));stroke-width:10;stroke-linecap:round}
+.trailmap .road.opt{stroke:var(--line);stroke-width:5;stroke-dasharray:1 9}
+.trailmap .seg{fill:none;stroke:var(--ph);stroke-width:5;stroke-linecap:round}
+.trailmap .stop{cursor:pointer}
+.trailmap .stop .dot{fill:var(--surface);stroke:var(--ph);stroke-width:2.5}
+.trailmap .stop text{font:700 12px var(--f-mono);fill:var(--ph);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.trailmap .stop.done .dot{fill:var(--ph)}
+.trailmap .stop.done text{fill:var(--surface)}
+.trailmap .stop.opt .dot{stroke-dasharray:3 3}
+.trailmap .stop:hover .dot,.trailmap .stop:focus .dot{stroke-width:4}
+.trailmap .stop:focus{outline:none}
+.trailmap .ring{fill:none;stroke:var(--ink);stroke-width:2}
+.trailmap .pulse{fill:none;stroke:var(--ph);stroke-width:3;transform-box:fill-box;transform-origin:center;animation:trailpulse 2.4s ease-out infinite}
 @keyframes trailpulse{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.8)}}
-@media (prefers-reduced-motion:reduce){.trail .pulse{animation:none;opacity:0}}
-.trail .flag line{stroke:var(--ph);stroke-width:2}
-.trail .flag path{fill:var(--ph)}
-.trail .lbl{font:700 11px var(--f-mono);fill:var(--ph);text-anchor:middle;letter-spacing:.04em}
-.trail .you rect{fill:var(--ink)}
-.trail .you text{font:700 10.5px var(--f-mono);fill:var(--surface);text-anchor:middle;dominant-baseline:central;letter-spacing:.08em}
+@media (prefers-reduced-motion:reduce){.trailmap .pulse{animation:none;opacity:0}}
+.trailmap .flag line{stroke:var(--ph);stroke-width:2}
+.trailmap .flag path{fill:var(--ph)}
+.trailmap .lbl{font:700 11px var(--f-mono);fill:var(--ph);text-anchor:middle;letter-spacing:.04em}
+.trailmap .you rect{fill:var(--ink)}
+.trailmap .you text{font:700 10.5px var(--f-mono);fill:var(--surface);text-anchor:middle;dominant-baseline:central;letter-spacing:.08em}
 .tlegend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted)}
 .tlegend span{display:inline-flex;align-items:center;gap:6px}
 .tlegend i{width:10px;height:10px;border-radius:50%;background:var(--ph);flex:none}
@@ -532,8 +538,8 @@ details.hint p{margin-top:6px;font-size:14.5px;color:var(--muted)!important}
 .wdays .today{color:var(--ink)}
 .wdays .today i{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--accent)}
 .wdays .fut i{border-style:dashed}
-.goal{display:inline-flex;align-items:center;gap:8px;font-size:15px}
-.goal select{font:inherit;font-size:16px;padding:8px 10px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.goalpick{display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.goalpick select{font:inherit;font-size:16px;padding:8px 10px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
 .btn{min-height:44px;cursor:pointer}
 label.btn{cursor:pointer}
 .btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
@@ -544,6 +550,7 @@ label.btn{cursor:pointer}
 .sync{flex-wrap:wrap}
 .sync a{font-weight:700;white-space:nowrap}
 .foot{max-width:1040px;margin:48px auto 0;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+@media (max-width:600px){.plain{grid-template-columns:minmax(0,1fr)!important;flex-direction:column!important;gap:6px!important}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -599,7 +606,7 @@ label.btn{cursor:pointer}
 
       <div class="card stack">
         <div class="row" style="justify-content:space-between"><h2>Your trail</h2><span class="muted" style="font-size:14px">Each stop is a week. Tap one to open it.</span></div>
-        <div class="trail" id="trail"></div>
+        <div class="trailmap" id="trail"></div>
         <div class="tlegend" id="tLegend"></div>
         <p class="muted" style="font-size:13.5px">Filled stops are finished weeks and the ringed stop is where you are. Flags mark the three exams and the end of the core plan; the dotted stretch is the optional MuleSoft track.</p>
       </div>
@@ -610,7 +617,7 @@ label.btn{cursor:pointer}
           <div class="wdays" id="hWeekDots"></div>
           <p id="hMsg" style="font-size:15px"></p>
           <div class="row"><button class="btn" id="hToday" type="button">I studied today</button>
-            <label class="goal" for="hGoal">Weekly goal <select id="hGoal"></select> days</label></div>
+            <label class="goalpick" for="hGoal">Weekly goal <select id="hGoal"></select> days</label></div>
           <p class="muted" style="font-size:13.5px">A study day is any day you tick a task, lock in a quiz answer or press the button. Your streak counts the weeks in a row you reach your goal, so rest days never break it.</p>
         </div>
         <div class="card stack">
@@ -651,7 +658,7 @@ label.btn{cursor:pointer}
       </div>
 
       <div class="card">
-        <div class="row" style="justify-content:space-between"><h3>Your route</h3><span class="muted" style="font-size:14px">Tap a week to open it</span></div>
+        <div class="row" style="justify-content:space-between"><h3>Your route</h3><span class="muted" style="font-size:14px">Tap a week to open it<span class="route-hint">Swipe sideways to see every week</span></span></div>
         <div class="route-wrap"><div class="route" id="route"></div><div class="route-flags" id="routeFlags"></div><div class="route-labels" id="routeLabels"></div></div>
       </div>
 
@@ -5825,6 +5832,8 @@ function updateVideoStats(){
 function buildRoute(prefix){
   var cur=TODAY_I,r=$("route"+prefix),f=$("routeFlags"+prefix),l=$("routeLabels"+prefix),cols="repeat("+WEEKS.length+",minmax(0,1fr))";
   r.style.gridTemplateColumns=f.style.gridTemplateColumns=l.style.gridTemplateColumns=cols;
+  r.parentNode.style.setProperty("--route-min",(WEEKS.length*30)+"px");
+  requestAnimationFrame(function(){var w=r.parentNode,now=r.children[cur];if(now&&w.scrollWidth>w.clientWidth)w.scrollLeft=Math.max(0,now.offsetLeft-w.clientWidth/3);});
   r.innerHTML=WEEKS.map(function(wk,i){return '<a class="ph-'+wk.ph+(wk.optional?" opt":"")+(weekDone(wk)?" past":"")+(i===cur?" now":"")+'" href="#week-'+wk.n+'" title="Week '+wk.n+': '+esc(wk.title)+(wk.optional?' (optional)':'')+'" aria-label="Week '+wk.n+': '+esc(wk.title)+'">'+wk.n+'</a>';}).join("");
   f.innerHTML=WEEKS.map(function(wk){var ex=EXAMS.filter(function(e){return e.week===wk.n;})[0];return '<span>'+(ex?{admin:"ADM",pd:"PD",afs:"AFS"}[ex.key]+" ▲":"")+'</span>';}).join("");
   var spans=[],i=0;

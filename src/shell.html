@@ -49,7 +49,7 @@
 
       <div class="card stack">
         <div class="row" style="justify-content:space-between"><h2>Your trail</h2><span class="muted" style="font-size:14px">Each stop is a week. Tap one to open it.</span></div>
-        <div class="trail" id="trail"></div>
+        <div class="trailmap" id="trail"></div>
         <div class="tlegend" id="tLegend"></div>
         <p class="muted" style="font-size:13.5px">Filled stops are finished weeks and the ringed stop is where you are. Flags mark the three exams and the end of the core plan; the dotted stretch is the optional MuleSoft track.</p>
       </div>
@@ -60,7 +60,7 @@
           <div class="wdays" id="hWeekDots"></div>
           <p id="hMsg" style="font-size:15px"></p>
           <div class="row"><button class="btn" id="hToday" type="button">I studied today</button>
-            <label class="goal" for="hGoal">Weekly goal <select id="hGoal"></select> days</label></div>
+            <label class="goalpick" for="hGoal">Weekly goal <select id="hGoal"></select> days</label></div>
           <p class="muted" style="font-size:13.5px">A study day is any day you tick a task, lock in a quiz answer or press the button. Your streak counts the weeks in a row you reach your goal, so rest days never break it.</p>
         </div>
         <div class="card stack">
@@ -101,7 +101,7 @@
       </div>
 
       <div class="card">
-        <div class="row" style="justify-content:space-between"><h3>Your route</h3><span class="muted" style="font-size:14px">Tap a week to open it</span></div>
+        <div class="row" style="justify-content:space-between"><h3>Your route</h3><span class="muted" style="font-size:14px">Tap a week to open it<span class="route-hint">Swipe sideways to see every week</span></span></div>
         <div class="route-wrap"><div class="route" id="route"></div><div class="route-flags" id="routeFlags"></div><div class="route-labels" id="routeLabels"></div></div>
       </div>
 

@@ -332,6 +332,8 @@ function updateVideoStats(){
 function buildRoute(prefix){
   var cur=TODAY_I,r=$("route"+prefix),f=$("routeFlags"+prefix),l=$("routeLabels"+prefix),cols="repeat("+WEEKS.length+",minmax(0,1fr))";
   r.style.gridTemplateColumns=f.style.gridTemplateColumns=l.style.gridTemplateColumns=cols;
+  r.parentNode.style.setProperty("--route-min",(WEEKS.length*30)+"px");
+  requestAnimationFrame(function(){var w=r.parentNode,now=r.children[cur];if(now&&w.scrollWidth>w.clientWidth)w.scrollLeft=Math.max(0,now.offsetLeft-w.clientWidth/3);});
   r.innerHTML=WEEKS.map(function(wk,i){return '<a class="ph-'+wk.ph+(wk.optional?" opt":"")+(weekDone(wk)?" past":"")+(i===cur?" now":"")+'" href="#week-'+wk.n+'" title="Week '+wk.n+': '+esc(wk.title)+(wk.optional?' (optional)':'')+'" aria-label="Week '+wk.n+': '+esc(wk.title)+'">'+wk.n+'</a>';}).join("");
   f.innerHTML=WEEKS.map(function(wk){var ex=EXAMS.filter(function(e){return e.week===wk.n;})[0];return '<span>'+(ex?{admin:"ADM",pd:"PD",afs:"AFS"}[ex.key]+" ▲":"")+'</span>';}).join("");
   var spans=[],i=0;
