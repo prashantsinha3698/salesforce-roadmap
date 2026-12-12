@@ -1,0 +1,8 @@
+# Vercel serves this repo as static files with no build step, so it would
+# publish everything. Allowlist instead: ignore all, then keep only what the
+# page loads. If index.html ever needs another file, add it here.
+/*
+!/index.html
+!/favicon.ico
+!/avatar.svg
+!/icon.png

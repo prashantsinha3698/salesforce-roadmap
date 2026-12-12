@@ -94,6 +94,7 @@ commit the new `index.html` with your change.
 | `build.py` | Joins everything in `src/` into `index.html` |
 | `favicon.ico`, `avatar.svg`, `icon.png` | Site icons, the same files as prashantsinha.dev and the portfolio (`icon.png` is only the Apple touch icon) |
 | `assets/` | Screenshots for this README |
+| `.vercelignore` | Which files Vercel publishes: only `index.html` and the icons. Add a file here if the page starts loading it |
 
 Once the GitHub repository exists, put its address in `repo` in `src/site.js` so the footer links to it.
 
