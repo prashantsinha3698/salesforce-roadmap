@@ -53,6 +53,16 @@ Never edit `index.html` by hand: it is generated. Edit the files in `src/`, then
 
 Put your name, LinkedIn and repository link in `src/site.js` before you publish.
 
+## Where it lives
+
+The live address is **prashantsinha.dev/roadmaps/salesforce**. This repo deploys to its own Vercel project,
+and the main site (`prashantsinha.dev`) proxies that path to it with a rewrite. So:
+
+- Icons are inlined into `index.html` by `build.py`, because relative URLs would break under `/roadmaps/salesforce`.
+- `<link rel="canonical">` points at the prashantsinha.dev address, so search engines don't index the `vercel.app` copy.
+- The look matches prashantsinha.dev and the portfolio (tokens at the top of `src/style.css`, plus the "BRAND LAYER" at the end).
+- Light/dark is stored under the `theme` key, shared with the main site. Dark is the default.
+
 ## Deploy
 
 **Vercel**: push this repository to GitHub, then on vercel.com choose *Add New → Project*, import the repository, set the framework preset to *Other*, leave the build command empty and deploy. Vercel serves `index.html` as it is.

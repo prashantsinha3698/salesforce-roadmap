@@ -729,6 +729,7 @@ function buildMenu(){
   document.addEventListener("keydown",function(e){if(e.key==="Escape"&&document.body.classList.contains("nav-open")){setNav(false);$("navOpen").focus();}});
   document.querySelectorAll("#rail a[href^='#']").forEach(function(a){a.addEventListener("click",function(){setNav(false);});});
   window.addEventListener("resize",function(){if(window.innerWidth>=1024&&document.body.classList.contains("nav-open"))setNav(false);});
+  var tb=$("themeBtn");if(tb)tb.addEventListener("click",function(){var d=document.documentElement,n=d.getAttribute("data-theme")==="light"?"dark":"light";d.setAttribute("data-theme",n);try{localStorage.setItem("theme",n);}catch(e){}});
   var MK="sf-mastery-roadmap.railmin",b=$("railMin");
   try{if(localStorage.getItem(MK)==="1")document.body.classList.add("rail-min");}catch(e){}
   function sync(){var on=document.body.classList.contains("rail-min");b.setAttribute("aria-pressed",on?"true":"false");b.setAttribute("aria-label",on?"Expand menu":"Collapse menu");b.title=on?"Expand menu":"Collapse menu";}
