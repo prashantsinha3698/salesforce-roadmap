@@ -1,0 +1,54 @@
+# Salesforce Mastery Roadmap
+
+> A free, self-paced study plan from Salesforce basics to three certifications: Platform Administrator, Platform Developer and Agentforce Specialist. 31 core weeks, 4 optional MuleSoft weeks, 27 chapters and 18 portfolio projects.
+
+Made by Prashant Sinha. No account is needed and progress is saved in the reader's own browser. There are no deadlines. It is an independent study guide, not affiliated with or endorsed by Salesforce, Inc. The roadmap is one web page: links with a # open a section of it and need JavaScript, so read the full text file below instead if you can't run scripts.
+
+## Read this first
+
+- [Full text](https://prashantsinha.dev/roadmaps/salesforce/llms-full.txt): Every week, chapter, project and interview question as Markdown.
+- [The roadmap](https://prashantsinha.dev/roadmaps/salesforce): The interactive version for learners.
+
+## Chapters
+
+- [Chapter 0: The Salesforce map: every product and how they connect](https://prashantsinha.dev/roadmaps/salesforce#ch-0): An interactive tour: tap through every product, play a deal from lead to invoice, and watch an agent at work.
+- [Chapter 1: How Salesforce really works: orgs, metadata and multitenancy](https://prashantsinha.dev/roadmaps/salesforce#ch-1): The apartment-tower model, metadata vs data, sandboxes, and why governor limits exist.
+- [Chapter 2: Data modeling: objects, fields and relationships](https://prashantsinha.dev/roadmaps/salesforce#ch-2): Objects, field types, Lookup vs Master-Detail vs junction, roll-ups and formulas.
+- [Chapter 3: Users and the 4-layer security model](https://prashantsinha.dev/roadmaps/salesforce#ch-3): Profiles, permission sets, roles, OWD, sharing rules, and Apex that respects them.
+- [Chapter 4: Automation: validation rules, Flow and approvals](https://prashantsinha.dev/roadmaps/salesforce#ch-4): Which automation tool when, before- vs after-save flows, scheduled paths, fault paths.
+- [Chapter 5: Data management, reports and dashboards](https://prashantsinha.dev/roadmaps/salesforce#ch-5): Import Wizard vs Data Loader, upsert with External IDs, exports, report types, dashboards.
+- [Chapter 6: Sales Cloud: from lead to order](https://prashantsinha.dev/roadmaps/salesforce#ch-6): Leads and conversion, opportunities, price books, quotes, orders and contracts.
+- [Chapter 7: Service Cloud: from case to resolution](https://prashantsinha.dev/roadmaps/salesforce#ch-7): Channels, assignment, Omni-Channel, entitlements and milestones, knowledge, field service.
+- [Chapter 8: Your developer toolkit: VS Code, Salesforce CLI, Git and debug logs](https://prashantsinha.dev/roadmaps/salesforce#ch-8): Source-driven development, the sf commands you'll use daily, deployment and where to look when it breaks.
+- [Chapter 9: Apex and SOQL fundamentals](https://prashantsinha.dev/roadmaps/salesforce#ch-9): Types, collections, SOQL and SOSL, DML vs Database methods, classes, and the Map pattern.
+- [Chapter 10: Triggers and the order of execution](https://prashantsinha.dev/roadmaps/salesforce#ch-10): Before vs after, context variables, one trigger per object, recursion, and the save order.
+- [Chapter 11: Bulkification and governor limits](https://prashantsinha.dev/roadmaps/salesforce#ch-11): Why 200 records break naive code, the numbers to memorise, and how to prove your code is bulk-safe.
+- [Chapter 12: Testing and debugging Apex](https://prashantsinha.dev/roadmaps/salesforce#ch-12): Test anatomy, data factories, bulk/negative/permission tests, mocks, and reading debug logs.
+- [Chapter 13: Asynchronous Apex: future, Queueable, Batch and Schedulable](https://prashantsinha.dev/roadmaps/salesforce#ch-13): Which async tool when, callouts from triggers, Batch with Database.Stateful, scheduling and testing.
+- [Chapter 14: Lightning Web Components and Visualforce](https://prashantsinha.dev/roadmaps/salesforce#ch-14): Component anatomy, decorators, wire vs imperative Apex, events, LMS, and Visualforce MVC with PDFs.
+- [Chapter 15: Integration 1: how APIs work, and testing them in Postman](https://prashantsinha.dev/roadmaps/salesforce#ch-15): HTTP methods, URLs, headers, JSON bodies, status codes; Postman collections, environments and tests.
+- [Chapter 16: Integration 2: letting other systems in: Salesforce APIs, OAuth 2.0 and Apex REST](https://prashantsinha.dev/roadmaps/salesforce#ch-16): REST, Bulk, SOAP, Composite and Pub/Sub APIs; OAuth flows; External Client Apps; your own REST endpoint.
+- [Chapter 17: Integration 3: calling third-party APIs: callouts, Named Credentials and error handling](https://prashantsinha.dev/roadmaps/salesforce#ch-17): HttpRequest, Named and External Credentials, timeouts, retries, idempotency, async callouts, mocks, no-code options.
+- [Chapter 18: Integration 4: events, middleware and Slack: plugging other platforms into your business process](https://prashantsinha.dev/roadmaps/salesforce#ch-18): The six integration patterns, Platform Events, Change Data Capture, MuleSoft, Salesforce Connect, webhooks and Slack.
+- [Chapter 19: Data 360: ingest, harmonize, unify, activate](https://prashantsinha.dev/roadmaps/salesforce#ch-19): Data streams, DLOs and DMOs, identity resolution, calculated insights, segments, zero copy, AI grounding.
+- [Chapter 20: Revenue Cloud vs Salesforce CPQ: from quote to cash](https://prashantsinha.dev/roadmaps/salesforce#ch-20): Product catalog, configurator, pricing, quotes, orders, fulfilment orchestration and billing, old and new.
+- [Chapter 21: Agentforce: agents, subagents, instructions and actions](https://prashantsinha.dev/roadmaps/salesforce#ch-21): The reasoning loop, subagents (formerly topics), Flow and Apex actions, Agent Script, the Trust Layer.
+- [Chapter 22: Prompt Builder, grounding, testing and governance](https://prashantsinha.dev/roadmaps/salesforce#ch-22): Template types, merge fields, Flow and Apex grounding, retrievers, the Trust Layer, Testing Center.
+- [Chapter 23: OmniStudio and the wider Salesforce map](https://prashantsinha.dev/roadmaps/salesforce#ch-23): FlexCards, OmniScripts, Data Mappers, Integration Procedures; Experience, Marketing, Commerce, Field Service, Slack, Tableau, MuleSoft.
+- [Chapter 24: MuleSoft 1: what it is, and how it fits with Salesforce](https://prashantsinha.dev/roadmaps/salesforce#ch-24): Anypoint Platform, API-led connectivity, and when MuleSoft beats an Apex callout.
+- [Chapter 25: MuleSoft 2: your first Mule app: flows, connectors and DataWeave](https://prashantsinha.dev/roadmaps/salesforce#ch-25): Mule events, flows, connectors, DataWeave transformations, error handling, MUnit and CloudHub 2.0.
+- [Chapter 26: MuleSoft 3: Salesforce and MuleSoft in production: events, sync, security and operations](https://prashantsinha.dev/roadmaps/salesforce#ch-26): Salesforce Connector auth and operations, platform events and CDC listeners, batch, idempotency, API policies, monitoring.
+
+## Sections
+
+- [Weekly roadmap](https://prashantsinha.dev/roadmaps/salesforce#roadmap): Goal, checklist and interview question for each week.
+- [Video guide](https://prashantsinha.dev/roadmaps/salesforce#videos): Free masterclasses split into timestamped chapters.
+- [Interview prep](https://prashantsinha.dev/roadmaps/salesforce#interview): Questions with answers, by module.
+- [Projects](https://prashantsinha.dev/roadmaps/salesforce#projects): 18 projects from beginner to expert.
+- [Certifications](https://prashantsinha.dev/roadmaps/salesforce#certs): Exam weights and what to take next.
+
+## Optional
+
+- [Beyond the exams](https://prashantsinha.dev/roadmaps/salesforce#explore): MuleSoft, Tableau, CRM Analytics, Heroku, Slack platform, Modern JavaScript, AI engineering basics: LLMs, RAG, MCP, A2A, DevOps & release management, Experience Cloud, Field Service, Marketing Cloud, Commerce Cloud, OmniStudio & Industries, Data 360, deeper.
+- [Source code](https://github.com/prashantsinha3698/salesforce-roadmap): MIT licence.
+- [prashantsinha.dev](https://prashantsinha.dev/llms.txt): The author's notes and other work.

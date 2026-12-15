@@ -19,7 +19,7 @@ own browser.
 - **Roadmap**: 31 core weeks plus 4 optional MuleSoft weeks. Each week has a goal, a plain-words summary, a
   checklist (videos, Trailhead, builds, superbadges) and an interview question. There are no deadlines: mark a
   week finished when you understand it.
-- **Course**: 26 illustrated chapters, each with an everyday analogy, diagrams, the habit most developers get
+- **Course**: 27 illustrated chapters, each with an everyday analogy, diagrams, the habit most developers get
   wrong, a worked example and a two-question quiz.
 - **Video guide**: two free full-length masterclasses split into timestamped chapters and mapped to the course.
 - **Interview prep**: questions by module with answers on click, and a quiz per module.
@@ -84,7 +84,8 @@ commit the new `index.html` with your change.
 | `src/style.css` | All styles, light and dark |
 | `src/data-core.js` | Weeks, exams, Trailhead trails, library links, course parts |
 | `src/data-videos.js` | Video chapters and the video guide |
-| `src/ch-a.js` … `src/ch-g.js` | The 26 chapters |
+| `src/ch-0.js` | Chapter 0, the interactive Salesforce map (own layout and behaviour) |
+| `src/ch-a.js` … `src/ch-g.js` | Chapters 1–26 |
 | `src/interview.js` | Interview questions and module quizzes |
 | `src/projects.js` | Portfolio projects |
 | `src/explore.js` | Beyond-the-exams topics |
@@ -94,9 +95,28 @@ commit the new `index.html` with your change.
 | `build.py` | Joins everything in `src/` into `index.html` |
 | `favicon.ico`, `avatar.svg`, `icon.png` | Site icons, the same files as prashantsinha.dev and the portfolio (`icon.png` is only the Apple touch icon) |
 | `assets/` | Screenshots for this README |
-| `.vercelignore` | Which files Vercel publishes: only `index.html` and the icons. Add a file here if the page starts loading it |
+| `.vercelignore` | Which files Vercel publishes: `index.html`, the icons, the share image and the crawler files. Add a file here if the page starts loading it |
 
-Once the GitHub repository exists, put its address in `repo` in `src/site.js` so the footer links to it.
+### Search engines and AI assistants
+
+The page is drawn by JavaScript, so `build.py` also writes plain versions for crawlers that don't run it. This
+step needs [Node](https://nodejs.org); without it the build still works and keeps the last copies.
+
+| File | What it's for |
+| --- | --- |
+| `llms.txt`, `llms-full.txt` | Index and full text of the roadmap for AI assistants ([llmstxt.org](https://llmstxt.org)). Quizzes are left out |
+| `sitemap.xml` | The page's address, last change and share image. The main site's `robots.txt` points to it |
+| `src/outline.html`, `src/schema.html` | Generated: the `<noscript>` outline and the structured data inside `index.html` |
+| `share.png` | Preview picture for links. Made from `assets/share-card.html` |
+| `tools/crawlers.mjs` | Generates the text files |
+
+To redraw the share image after changing the card (macOS, with Chrome installed):
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --virtual-time-budget=6000 --window-size=1200,630 --screenshot="$PWD/share.png" "file://$PWD/assets/share-card.html"
+```
+
+Never edit the generated files by hand. Commit them along with `index.html`.
 
 ## Deploy
 

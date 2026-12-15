@@ -278,9 +278,10 @@ function ensureChapter(n){
   if($("v-ch-"+n))return;
   var c=CH_BY[n];if(!c)return;
   var s=document.createElement("section");s.className="view ph-"+c.ph;s.setAttribute("data-view","ch-"+n);s.id="v-ch-"+n;s.hidden=true;
-  s.innerHTML=chapterHTML(c);
+  s.innerHTML=c.html?c.html(c):chapterHTML(c);
   document.querySelector("main").appendChild(s);
   s.querySelectorAll("[data-quiz]").forEach(renderQuiz);
+  if(c.init)c.init(s);
   refresh();
 }
 function fillStatic(){
@@ -693,7 +694,7 @@ function updateHome(){
   var si=streakInfo(),wk=WEEKS[TODAY_I],core=ALL_IDS.filter(function(id){return state.done[id];}).length,pct=ALL_IDS.length?Math.round(core/ALL_IDS.length*100):0;
   var any=core||OPT_IDS.some(function(id){return state.done[id];})||si.total||Object.keys(state.done).length,allDone=WEEKS.every(weekDone);
   $("hTitle").textContent=allDone?"You've walked the whole trail":!any?"Learn Salesforce properly, one week at a time":wk.optional?"Core plan done. You're on optional Week "+wk.n:"Welcome back. You're on Week "+wk.n;
-  $("hSub").textContent=!any?"Thirty-one self-paced weeks from your first org to Admin, Platform Developer and Agentforce Specialist, with 26 illustrated chapters, quizzes, interview prep and portfolio projects. No account needed: your progress stays in this browser.":"Week "+wk.n+": "+wk.title+". "+wk.goal;
+  $("hSub").textContent=!any?"Thirty-one self-paced weeks from your first org to Admin, Platform Developer and Agentforce Specialist, with 27 illustrated chapters, quizzes, interview prep and portfolio projects. No account needed: your progress stays in this browser.":"Week "+wk.n+": "+wk.title+". "+wk.goal;
   $("hGo").textContent=!any?"Start Week 0":"Continue Week "+wk.n;
   $("hPct").textContent=pct+"%";$("hStreak").textContent=si.streak;$("hDays").textContent=si.cur+"/"+state.goal;
   $("hGoal").value=String(state.goal);

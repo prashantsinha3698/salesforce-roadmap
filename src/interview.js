@@ -101,7 +101,7 @@ var IQX={
      ["How do you expose a guided process to unauthenticated users safely?","A guest profile with minimal access and secure guest settings, no direct record access (server-side logic decides what to create or read), CAPTCHA or rate limits, and validation of every input.",3]]
 };
 var MODULES=[
- {key:"admin",name:"Admin",ph:"admin",chapters:[1,2,3,4,5,6,7],about:"Platform, data model, security, automation, data, Sales and Service Cloud: what Admin and junior developer interviews test first."},
+ {key:"admin",name:"Admin",ph:"admin",chapters:[0,1,2,3,4,5,6,7],about:"Platform, data model, security, automation, data, Sales and Service Cloud: what Admin and junior developer interviews test first."},
  {key:"dev",name:"Developer",ph:"dev",chapters:[8,9,10,11,12,13,14],about:"Tools, Apex, triggers, limits, tests, async and LWC: the core of every Salesforce developer interview."},
  {key:"int",name:"Integration",ph:"dev",chapters:[15,16,17,18],about:"APIs, OAuth, callouts, events and middleware: where interviews separate mid-level from senior developers."},
  {key:"ai",name:"Agentforce & Data 360",ph:"ai",chapters:[19,21,22],about:"Data 360, agents, actions, prompts, testing and governance: the Agentforce Specialist exam and AI-focused roles."},

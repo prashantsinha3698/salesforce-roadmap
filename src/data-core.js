@@ -24,6 +24,7 @@ var WEEKS=[
   goal:"Learn what Salesforce is, set up your free tools, and understand the one idea everything else sits on: orgs, metadata and multitenancy.",
   plain:"Before a trek you pack your bag and read the map. This week is the map.",
   items:[
+   w("w0-0","read","Chapter 0: The Salesforce map","#ch-0","Interactive: every product, five record lifecycles, an agent replay and a match game",45),
    w("w0-1","watch","Admin Masterclass · 0:00 → 1:40:47",YT+"qN95TmywOko","The video you're on (Jeet Singh): what Salesforce is, editions, your dev account, apps, MVC",101),
    w("w0-2","watch","Salesforce CRM full tutorial for beginners",YT+"a5oxfjdoJOg","Drew Brockbank · the end user's view of how sales teams actually use it",44),
    w("w0-3","do","Sign up for a free Developer Edition org","https://developer.salesforce.com/signup","Your long-lived lab for every build task in this plan"),
@@ -582,7 +583,7 @@ var PAPERS=[
 /* ---------- course structure (chapters are added by the ch-*.js files) ---------- */
 var CH=[];
 var PARTS={
- A:{name:"Platform & Admin",ph:"admin",weeks:"Weeks 0–8 · Chapters 1–7",about:"How Salesforce works, how data is modeled, who can see what, automation without code, moving data, and the two clouds every company uses. This is the Admin exam, and every later chapter builds on it."},
+ A:{name:"Platform & Admin",ph:"admin",weeks:"Weeks 0–8 · Chapters 0–7",about:"How Salesforce works, how data is modeled, who can see what, automation without code, moving data, and the two clouds every company uses. This is the Admin exam, and every later chapter builds on it."},
  B:{name:"Developer core",ph:"dev",weeks:"Weeks 9–17 · Chapters 8–14",about:"Your tools, Apex and SOQL, triggers and the save order, bulkification, tests, async processing and the user interface. Most of the Platform Developer exam lives here."},
  C:{name:"Integration",ph:"dev",weeks:"Weeks 18–22 · Chapters 15–18",about:"Connecting Salesforce to the outside world: how APIs work, testing them in Postman, letting other systems in safely, calling third-party APIs, and event-driven designs with MuleSoft and Slack. Interviewers ask about this constantly."},
  D:{name:"Data 360 & Revenue Cloud",ph:"clouds",weeks:"Weeks 23–24 · Chapters 19–20",about:"Unifying customer data so AI can use it (20% of the Agentforce exam), and how quoting, pricing and billing work in Salesforce CPQ versus the native Revenue Cloud."},
@@ -591,7 +592,7 @@ var PARTS={
  G:{name:"MuleSoft (optional track)",ph:"dev",weeks:"Optional weeks 31–34 · Chapters 24–26",about:"Salesforce's integration platform, from what it is to a production-grade two-way sync: Anypoint Platform, API-led connectivity, DataWeave, the Salesforce Connector, batch, security and operations. Optional weeks after the core plan, but in about 1 in 7 Salesforce developer job ads. (Not to be confused with Vlocity, which became OmniStudio in Chapter 23.)"}
 };
 var COURSE_MAP={w:760,h:178,
- n:{A:[1,16,114,82,"Part A","Platform & Admin|Ch 1–7 · W0–8","2"],B:[130,16,114,82,"Part B","Developer core|Ch 8–14 · W9–17","2"],C:[259,16,114,82,"Part C","Integration|Ch 15–18 · W18–22","2"],
+ n:{A:[1,16,114,82,"Part A","Platform & Admin|Ch 0–7 · W0–8","2"],B:[130,16,114,82,"Part B","Developer core|Ch 8–14 · W9–17","2"],C:[259,16,114,82,"Part C","Integration|Ch 15–18 · W18–22","2"],
     D:[388,16,114,82,"Part D","Data 360 &|Revenue · W23–24","2"],E:[517,16,114,82,"Part E","Agentforce & AI|Ch 21–22 · W25–28","2"],F:[646,16,113,82,"Part F","OmniStudio &|wider map · W29","2"],
     xA:[1,132,114,34,"Admin exam","","a"],xC:[259,132,114,34,"PD exam","","a"],xE:[517,132,114,34,"AFS exam","","a"],G:[646,132,113,34,"G · MuleSoft","weeks 31–34","2"]},
  e:[["A","B"],["B","C"],["C","D"],["D","E"],["E","F"],["A","xA","","d"],["C","xC","","d"],["E","xE","","d"],["F","G","optional","d"]]};
