@@ -5,8 +5,8 @@ Administrator, Platform Developer and Agentforce Specialist), plus an optional M
 
 **Live:** [prashantsinha.dev/roadmaps/salesforce](https://prashantsinha.dev/roadmaps/salesforce)
 
-It's a single static web page. There's no account, no server and no tracking: your progress is saved in your
-own browser.
+It's a single static web page. There's no account and no server: your progress is saved in your own browser.
+Visits are counted with Google Analytics ([privacy](https://prashantsinha.dev/privacy)).
 
 | Dark | Light |
 | --- | --- |

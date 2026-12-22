@@ -718,6 +718,7 @@ function buildFoot(){
   var s=(typeof SITE==="object"&&SITE)||{},bits=[],ok=function(u){return typeof u==="string"&&/^https:\/\//.test(u);};
   if(s.author)bits.push('Made by '+(ok(s.linkedin)?'<a href="'+esc(s.linkedin)+'" target="_blank" rel="noopener">'+esc(s.author)+'</a>':esc(s.author)));
   if(ok(s.repo))bits.push('<a href="'+esc(s.repo)+'" target="_blank" rel="noopener">Source on GitHub</a>: a star helps other learners find it');
+  bits.push('<a href="https://prashantsinha.dev/privacy">Privacy</a>');
   $("siteFoot").innerHTML=(bits.length?'<p>'+bits.join(' · ')+'</p>':'')+'<p>An independent study guide, not affiliated with or endorsed by Salesforce, Inc. Salesforce, Trailhead, Agentforce, MuleSoft, Slack and Tableau are trademarks of Salesforce, Inc. Videos and articles belong to their creators.</p>';
 }
 
