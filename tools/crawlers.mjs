@@ -10,7 +10,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const URL_ = "https://prashantsinha.dev/roadmaps/salesforce";
+const URL_ = "https://www.prashantsinha.dev/roadmaps/salesforce";
 const read = (f) => fs.readFileSync(path.join(ROOT, "src", f), "utf8");
 const parts = process.argv.slice(2);
 const names = "WEEKS,PHASES,CH,PARTS,PROJECTS,PLEVELS,PMODS,EXPLORE,IQX,SITE,M0,M0_LIFE,M0_NAMES,EXAMS";
@@ -59,7 +59,7 @@ const idx = [
   "", "## Optional", "",
   `- [Beyond the exams](${URL_}#explore): ${D.EXPLORE.map((e) => line(e.name)).join(", ")}.`,
   ...(D.SITE.repo ? [`- [Source code](${D.SITE.repo}): MIT licence.`] : []),
-  "- [prashantsinha.dev](https://prashantsinha.dev/llms.txt): The author's notes and other work.", "",
+  "- [prashantsinha.dev](https://www.prashantsinha.dev/llms.txt): The author's notes and other work.", "",
 ];
 
 /* ---------- llms-full.txt ---------- */
@@ -123,7 +123,7 @@ const outline =
   `<h3>Portfolio projects</h3><ul>${li(D.PROJECTS.map((p) => `${line(p.title)}: ${line(p.tag)}`))}</ul></div></noscript>\n`;
 
 /* ---------- structured data ---------- */
-const person = { "@type": "Person", name: D.SITE.author, url: "https://prashantsinha.dev", sameAs: [D.SITE.linkedin, "https://github.com/prashantsinha3698"] };
+const person = { "@type": "Person", name: D.SITE.author, url: "https://www.prashantsinha.dev", sameAs: [D.SITE.linkedin, "https://github.com/prashantsinha3698"] };
 const schema = {
   "@context": "https://schema.org", "@type": "Course", name: "Salesforce Mastery Roadmap", description: summary, url: URL_, image: `${URL_}/share.png`,
   inLanguage: "en", isAccessibleForFree: true, educationalLevel: "Beginner to intermediate", author: person, provider: person,

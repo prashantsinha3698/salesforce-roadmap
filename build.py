@@ -21,7 +21,7 @@ head=r('head.html')+r('schema.html')
 shell=r('shell.html'); assert shell.count('<main>')==1
 shell=shell.replace('<main>','<main>\n'+r('outline.html'))
 out='<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'+head+'<style>\n'+r('style.css')+'</style>\n</head>\n<body>\n'+shell+'\n<script>\n(function(){\n"use strict";\n'+js+'\n})();\n</script>\n</body>\n</html>\n'
-idx=os.path.join(D,'index.html'); smap=os.path.join(D,'sitemap.xml'); URL='https://prashantsinha.dev/roadmaps/salesforce'
+idx=os.path.join(D,'index.html'); smap=os.path.join(D,'sitemap.xml'); URL='https://www.prashantsinha.dev/roadmaps/salesforce'
 old=open(idx,encoding='utf-8').read() if os.path.exists(idx) else ''
 # <lastmod> moves only when the page really changed
 if old!=out or not os.path.exists(smap):

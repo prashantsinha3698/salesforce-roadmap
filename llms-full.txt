@@ -2,7 +2,7 @@
 
 > A free, self-paced study plan from Salesforce basics to three certifications: Platform Administrator, Platform Developer and Agentforce Specialist. 31 core weeks, 4 optional MuleSoft weeks, 27 chapters and 18 portfolio projects.
 
-Interactive version: https://prashantsinha.dev/roadmaps/salesforce
+Interactive version: https://www.prashantsinha.dev/roadmaps/salesforce
 
 ## Weekly plan
 
@@ -12,14 +12,14 @@ Goal: Learn what Salesforce is, set up your free tools, and understand the one i
 
 In plain words: Before a trek you pack your bag and read the map. This week is the map.
 
-- [Chapter 0: The Salesforce map](https://prashantsinha.dev/roadmaps/salesforce#ch-0): Interactive: every product, five record lifecycles, an agent replay and a match game
+- [Chapter 0: The Salesforce map](https://www.prashantsinha.dev/roadmaps/salesforce#ch-0): Interactive: every product, five record lifecycles, an agent replay and a match game
 - [Admin Masterclass · 0:00 → 1:40:47](https://www.youtube.com/watch?v=qN95TmywOko): The video you're on (Jeet Singh): what Salesforce is, editions, your dev account, apps, MVC
 - [Salesforce CRM full tutorial for beginners](https://www.youtube.com/watch?v=a5oxfjdoJOg): Drew Brockbank · the end user's view of how sales teams actually use it
 - [Sign up for a free Developer Edition org](https://developer.salesforce.com/signup): Your long-lived lab for every build task in this plan
 - [Trailhead: Salesforce Platform Basics](https://trailhead.salesforce.com/content/learn/modules/starting_force_com): Architecture, multitenancy, metadata, APIs
 - [Trailhead: Trailhead Playground Management](https://trailhead.salesforce.com/content/learn/modules/trailhead_playground_management): How challenge orgs work
-- [Chapter 1: How Salesforce really works](https://prashantsinha.dev/roadmaps/salesforce#ch-1): Analogy, two flowcharts, the hard-coded Id trap, your first lab
-- [Chapter 1 quiz (2 questions)](https://prashantsinha.dev/roadmaps/salesforce#ch-1-quiz): Lock in your answers, then read the explanations
+- [Chapter 1: How Salesforce really works](https://www.prashantsinha.dev/roadmaps/salesforce#ch-1): Analogy, two flowcharts, the hard-coded Id trap, your first lab
+- [Chapter 1 quiz (2 questions)](https://www.prashantsinha.dev/roadmaps/salesforce#ch-1-quiz): Lock in your answers, then read the explanations
 
 Interview question: What is multitenancy, and why does it force Salesforce to have governor limits?
 
@@ -30,7 +30,7 @@ Goal: Design a small data model yourself and know exactly when to choose Lookup,
 In plain words: An object is a spreadsheet tab, a field is a column, a record is a row. A relationship is one tab pointing at another: a Lookup is a loose friendship, a Master-Detail is a parent the child can't live without, and a Junction is the enrolment sheet that links students to courses.
 
 - [Admin Masterclass · 1:40:47 → 5:31:55](https://www.youtube.com/watch?v=qN95TmywOko&t=6047s): Custom app, field types, relationships, field attributes, Schema Builder
-- [Chapter 2: Data modeling, objects & relationships](https://prashantsinha.dev/roadmaps/salesforce#ch-2): Relationship flowcharts, the roll-up trigger trap, Course Enrollment lab
+- [Chapter 2: Data modeling, objects & relationships](https://www.prashantsinha.dev/roadmaps/salesforce#ch-2): Relationship flowcharts, the roll-up trigger trap, Course Enrollment lab
 - [Trailhead: Data Modeling](https://trailhead.salesforce.com/content/learn/modules/data_modeling)
 - [Trailhead: Formulas & Validations](https://trailhead.salesforce.com/content/learn/modules/point_click_business_logic): Formula fields, roll-up summaries, validation rules
 - [Trailhead: Lightning App Builder](https://trailhead.salesforce.com/content/learn/modules/lightning_app_builder)
@@ -47,7 +47,7 @@ Goal: Explain why a user can or can't see a record or a field, layer by layer, a
 In plain words: Think of an office building. Your badge gets you through the front door (org access). Your floor pass decides which rooms you can enter (object permissions). Some drawers are locked even inside rooms you can enter (field-level security). And individual folders get shared person by person (record sharing: org-wide defaults, role hierarchy, sharing rules).
 
 - [Admin Masterclass · 8:14:51 → end](https://www.youtube.com/watch?v=qN95TmywOko&t=29691s): Users, licences, profiles, permission sets, roles, OWD, sharing rules
-- [Chapter 3: Users & the 4-layer security model](https://prashantsinha.dev/roadmaps/salesforce#ch-3): How Salesforce decides who sees what, and Apex security with USER_MODE
+- [Chapter 3: Users & the 4-layer security model](https://www.prashantsinha.dev/roadmaps/salesforce#ch-3): How Salesforce decides who sees what, and Apex security with USER_MODE
 - [Org-wide defaults & role hierarchy, explained](https://www.youtube.com/watch?v=WM4abSN1ps4): Salesforce Makes Sense
 - [OWD, roles, sharing rules, manual & Apex sharing](https://www.youtube.com/watch?v=0_D3HqAjp-s): Salesforce Makes Sense · Chapter 47
 - [Trailhead: User Management](https://trailhead.salesforce.com/content/learn/modules/lex_implementation_user_setup_mgmt)
@@ -65,7 +65,7 @@ In plain words: A Flow is a robot that follows a recipe: when this happens, chec
 
 - [Introduction to Flow Builder · Day 1](https://www.youtube.com/watch?v=og6WyT2Ry-Y): Apex Hours; continue with their Flow playlist if you like the style
 - [Ultimate Salesforce Flow crash course](https://www.youtube.com/watch?v=rTHJf8HvYyI): Salesforce Ben
-- [Chapter 4: Validation rules, Flow & approvals](https://prashantsinha.dev/roadmaps/salesforce#ch-4): Which tool when, the loop trap, enrollment automations
+- [Chapter 4: Validation rules, Flow & approvals](https://www.prashantsinha.dev/roadmaps/salesforce#ch-4): Which tool when, the loop trap, enrollment automations
 - [Trail: Build Flows with Flow Builder](https://trailhead.salesforce.com/content/learn/trails/build-flows-with-flow-builder)
 - [Trailhead: Record-Triggered Flows](https://trailhead.salesforce.com/content/learn/modules/record-triggered-flows)
 - [Trailhead: Business Process Automation](https://trailhead.salesforce.com/content/learn/modules/business_process_automation): Approval processes
@@ -83,7 +83,7 @@ Goal: Move data in and out safely (insert, update, upsert, delete, export) and t
 In plain words: The Import Wizard is carrying in a box by hand; Data Loader is the moving truck. An External ID is the barcode on each box that tells you which shelf it belongs on, so loading twice updates instead of duplicating.
 
 - [Admin Masterclass · 5:31:55 → 8:14:51](https://www.youtube.com/watch?v=qN95TmywOko&t=19915s): Data management, Data Loader (insert, update, delete, export), command-line Data Loader
-- [Chapter 5: Data management, reports & dashboards](https://prashantsinha.dev/roadmaps/salesforce#ch-5): Import Wizard vs Data Loader, upsert with External IDs, report types
+- [Chapter 5: Data management, reports & dashboards](https://www.prashantsinha.dev/roadmaps/salesforce#ch-5): Import Wizard vs Data Loader, upsert with External IDs, report types
 - [Data Loader: upsert with an External ID](https://www.youtube.com/watch?v=rhbESvOcTkI): Tech Trivia
 - [Reports & dashboards, step by step](https://www.youtube.com/watch?v=PWs--9h_7MM): Salesforce Hulk
 - [Trailhead: Data Management](https://trailhead.salesforce.com/content/learn/modules/lex_implementation_data_management)
@@ -99,7 +99,7 @@ Goal: Walk a lead all the way to an order, and know which standard objects and f
 
 In plain words: Sales Cloud is the shop floor: leads are strangers, accounts and contacts are the customer, opportunities are deals, and price books decide what everything costs.
 
-- [Chapter 6: Sales Cloud, lead to cash](https://prashantsinha.dev/roadmaps/salesforce#ch-6): Lead conversion, price books, quotes, orders
+- [Chapter 6: Sales Cloud, lead to cash](https://www.prashantsinha.dev/roadmaps/salesforce#ch-6): Lead conversion, price books, quotes, orders
 - [Trailhead: Sales Cloud Basics](https://trailhead.salesforce.com/content/learn/modules/sales-cloud-platform-quick-look): 15 min overview
 - [Trailhead: Leads & Opportunities](https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience): Lead conversion, sales process, Path
 - [Opportunities, price books & quotes (full demo)](https://www.youtube.com/watch?v=4pM7B45D88E): Salesforce Hulk
@@ -113,7 +113,7 @@ Goal: Follow a case from arrival to resolution, and cover the Agentforce part (8
 
 In plain words: Service Cloud is the help desk: channels bring problems in, routing sends them to the right person, timers keep promises, and knowledge answers them. Agentforce is an AI colleague who can work the same desk.
 
-- [Chapter 7: Service Cloud, case to resolution](https://prashantsinha.dev/roadmaps/salesforce#ch-7): Channels, routing, entitlements, knowledge
+- [Chapter 7: Service Cloud, case to resolution](https://www.prashantsinha.dev/roadmaps/salesforce#ch-7): Channels, routing, entitlements, knowledge
 - [Trailhead: Service Cloud Basics](https://trailhead.salesforce.com/content/learn/modules/service-cloud-platform-quick-look)
 - [What is Service Cloud? Beginner overview](https://www.youtube.com/watch?v=lf8xz5VIEUI): CRM Tutorials Library · console, cases, knowledge, Omni-Channel
 - [Service Cloud training playlist](https://www.youtube.com/playlist?list=PLaGX-30v1lh1Vor_2zqmunB76TF96fTVH): Apex Hours · case management, escalation rules, queues
@@ -129,9 +129,9 @@ Goal: Consolidate Part A before the exam: find what you can't yet explain, and f
 
 In plain words: A review week isn't lost time. Explaining ideas out loud and rebuilding labs without help is where knowledge turns into understanding. A good moment to start project a1 if you want a portfolio piece.
 
-- [Admin interview tab and module quiz](https://prashantsinha.dev/roadmaps/salesforce#interview-admin): Answer out loud first; tick what you can explain without notes
+- [Admin interview tab and module quiz](https://www.prashantsinha.dev/roadmaps/salesforce#interview-admin): Answer out loud first; tick what you can explain without notes
 - Redo the labs of your two weakest chapters from scratch: Without looking at the steps, then compare
-- [Finish any Admin superbadge you skipped](https://prashantsinha.dev/roadmaps/salesforce#trailhead): Object Relationships, Access Governance, Flow Administration
+- [Finish any Admin superbadge you skipped](https://www.prashantsinha.dev/roadmaps/salesforce#trailhead): Object Relationships, Access Governance, Flow Administration
 - Explain three ideas out loud in your own words: 4-layer security, before- vs after-save flows, Lookup vs Master-Detail; ask an AI tutor such as Claude to grade you
 - [Trail: Admin Intermediate (only the modules you need)](https://trailhead.salesforce.com/content/learn/trails/force_com_admin_intermediate)
 
@@ -158,7 +158,7 @@ Goal: Set up VS Code, the Salesforce CLI and Git, and move your Part A work into
 
 In plain words: Before writing code, set up the workbench: an editor, a command line that talks to your org, and Git so every change has a history you can return to.
 
-- [Chapter 8: Your developer toolkit](https://prashantsinha.dev/roadmaps/salesforce#ch-8): VS Code, Salesforce CLI, Git, debug logs, deployment
+- [Chapter 8: Your developer toolkit](https://www.prashantsinha.dev/roadmaps/salesforce#ch-8): VS Code, Salesforce CLI, Git, debug logs, deployment
 - [Set up VS Code + Salesforce CLI](https://trailhead.salesforce.com/content/learn/modules/sfdx_app_dev): Trailhead: App Development with Salesforce DX
 - [Set up VS Code for Salesforce](https://www.youtube.com/watch?v=F7c0RGqiqfw): TechCeaser
 - [Git & GitHub crash course](https://www.youtube.com/watch?v=RGOj5yH7evk): freeCodeCamp · branches, commits, pull requests
@@ -174,7 +174,7 @@ Goal: Read and write simple Apex classes, collections and queries without copyin
 In plain words: Clicks cover most needs. Apex covers the rest: you write the recipe yourself. SOQL is asking the database a question; DML is writing the answer back.
 
 - [Developer Masterclass · 0:00 → 2:01:19](https://www.youtube.com/watch?v=NjQdXoNriV0): Jeet Singh: data types, List/Set/Map, Developer Console, SOQL, SOSL, classes, DML
-- [Chapter 9: Apex & SOQL fundamentals](https://prashantsinha.dev/roadmaps/salesforce#ch-9): Collections, queries, DML, the Map pattern
+- [Chapter 9: Apex & SOQL fundamentals](https://www.prashantsinha.dev/roadmaps/salesforce#ch-9): Collections, queries, DML, the Map pattern
 - [SOQL crash course in one hour](https://www.youtube.com/watch?v=kw6SFQWQ11Q): SFDCFacts Academy
 - [Trail: Developer Beginner](https://trailhead.salesforce.com/content/learn/trails/force_com_dev_beginner)
 - [Trailhead: Apex Basics & Database](https://trailhead.salesforce.com/content/learn/modules/apex_database)
@@ -190,7 +190,7 @@ Goal: Write one trigger per object with a handler class, and recite the save ord
 In plain words: Saving a record is an assembly line with fixed stations in a fixed order. Triggers and flows are workers standing at particular stations.
 
 - [Developer Masterclass · 2:01:19 → 4:29:23](https://www.youtube.com/watch?v=NjQdXoNriV0&t=7279s): Trigger syntax, context variables, preventing recursion
-- [Chapter 10: Triggers & the order of execution](https://prashantsinha.dev/roadmaps/salesforce#ch-10): Context variables, handler pattern, recursion
+- [Chapter 10: Triggers & the order of execution](https://www.prashantsinha.dev/roadmaps/salesforce#ch-10): Context variables, handler pattern, recursion
 - [Order of Execution, explained](https://www.youtube.com/watch?v=ZJjuaBa_UaY): Salesforce Makes Sense
 - [The complete guide to Apex triggers (deeper dive)](https://www.youtube.com/watch?v=ebbj8RG5_bk): Coding With The Force
 - [Trailhead: Apex Triggers](https://trailhead.salesforce.com/content/learn/modules/apex_triggers)
@@ -207,7 +207,7 @@ Goal: Make every piece of code you've written bulk-safe, and prove it with a 200
 
 In plain words: The tower's water quota from Chapter 1, in practice: carry buckets, not cups. One query for the whole batch, one write at the end.
 
-- [Chapter 11: Bulkification & governor limits](https://prashantsinha.dev/roadmaps/salesforce#ch-11): Why 200 records break naive code, and the fix
+- [Chapter 11: Bulkification & governor limits](https://www.prashantsinha.dev/roadmaps/salesforce#ch-11): Why 200 records break naive code, and the fix
 - [Apex governor limits · Chapter 91](https://www.youtube.com/watch?v=w32LJ3K-mKI): Salesforce Makes Sense
 - [Apex governor limits (official table)](https://developer.salesforce.com/docs/atlas.en-us.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_apexgov.htm): Note which limits are higher in async
 - Prove your trigger is bulk-safe: A test that inserts 200 records and asserts the number of queries (Chapter 11 lab)
@@ -221,7 +221,7 @@ Goal: Write meaningful tests (bulk, negative and permission-based) and move code
 In plain words: A test class is a crash-test dummy. You build fake data, crash your code into it, then inspect the dummy. Coverage only tells you the dummy was in the car, not that you checked it afterwards.
 
 - [The complete guide to Apex tests](https://www.youtube.com/watch?v=zmO8TBMhb5M): Coding With The Force
-- [Chapter 12: Testing & debugging Apex](https://prashantsinha.dev/roadmaps/salesforce#ch-12): Real assertions, bulk and negative tests, mocks, debug logs
+- [Chapter 12: Testing & debugging Apex](https://www.prashantsinha.dev/roadmaps/salesforce#ch-12): Real assertions, bulk and negative tests, mocks, debug logs
 - [Trailhead: Apex Testing](https://trailhead.salesforce.com/content/learn/modules/apex_testing)
 - [Trailhead: Unit Testing on the Lightning Platform](https://trailhead.salesforce.com/content/learn/modules/unit-testing-on-the-lightning-platform)
 - [Debugging, Testing, and Deploying Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_debug_test_deploy.htm): Apex Developer Guide
@@ -238,7 +238,7 @@ Goal: Pick the right async tool for a scenario and test it with Test.startTest a
 In plain words: Synchronous code is a waiter standing at your table until the kitchen finishes. Async gives you a buzzer instead: Future and Queueable are the buzzer, Batch is a catering order delivered in trays of 200, and Schedulable is a delivery booked for 2 a.m.
 
 - [Developer Masterclass · 4:29:23 → end](https://www.youtube.com/watch?v=NjQdXoNriV0&t=16163s): Future, Queueable, Schedulable, Batch, Database.Stateful
-- [Chapter 13: Asynchronous Apex](https://prashantsinha.dev/roadmaps/salesforce#ch-13): Future vs Queueable vs Batch vs Schedulable
+- [Chapter 13: Asynchronous Apex](https://www.prashantsinha.dev/roadmaps/salesforce#ch-13): Future vs Queueable vs Batch vs Schedulable
 - [Asynchronous Apex masterclass](https://www.youtube.com/watch?v=GHwTiB5GrgM): MyTutorialRack · Batch, Queueable and Future side by side
 - [Trailhead: Asynchronous Apex](https://trailhead.salesforce.com/content/learn/modules/asynchronous_apex)
 - [Trailhead: Platform Events Basics](https://trailhead.salesforce.com/content/learn/modules/platform_events_basics)
@@ -253,7 +253,7 @@ Goal: Build components that show data with @wire, take input, and talk to their 
 In plain words: An LWC is a Lego brick for the screen: its own HTML, its own JavaScript, snapped onto a page next to other bricks.
 
 - [Beginner's guide to Lightning Web Components](https://www.youtube.com/watch?v=cMhWf7EwSSg): Coding With The Force
-- [Chapter 14: Lightning Web Components & Visualforce](https://prashantsinha.dev/roadmaps/salesforce#ch-14): Data down, events up; wire vs imperative; PDFs
+- [Chapter 14: Lightning Web Components & Visualforce](https://www.prashantsinha.dev/roadmaps/salesforce#ch-14): Data down, events up; wire vs imperative; PDFs
 - [LWC Masterclass (free, ~90 lessons)](https://www.youtube.com/playlist?list=PLEKSN4V4WEnIHRFCGDxjnjIlVJsZuek12): Salesforce Makes Sense · skip the JavaScript chapters you already know
 - [Trailhead: Lightning Web Components Basics](https://trailhead.salesforce.com/content/learn/modules/lightning-web-components-basics)
 - [LWC Recipes (official sample code)](https://github.com/trailheadapps/lwc-recipes)
@@ -280,7 +280,7 @@ Goal: Consolidate Part B before integration: rebuild from memory, explain out lo
 
 In plain words: Rebuilding something from memory shows exactly what you understood and what you only recognised. A good moment to start project d1 or d2.
 
-- [Developer interview tab and module quiz](https://prashantsinha.dev/roadmaps/salesforce#interview-dev): Answer out loud first
+- [Developer interview tab and module quiz](https://www.prashantsinha.dev/roadmaps/salesforce#interview-dev): Answer out loud first
 - Rebuild the Enrollment trigger from memory, with tests: Handler, bulk test, negative test, runAs; then compare with Chapters 10–12
 - [Trail: Build Apex Coding Skills](https://trailhead.salesforce.com/content/learn/trails/build-apex-coding-skills): Extra Apex practice
 - [Trail: Developer Intermediate (modules you haven't done)](https://trailhead.salesforce.com/content/learn/trails/force_com_dev_intermediate)
@@ -294,7 +294,7 @@ Goal: Understand requests, responses and status codes, and test any API in Postm
 
 In plain words: An API is a restaurant menu plus a waiter: you order from the list, and the kitchen stays hidden.
 
-- [Chapter 15: APIs, HTTP & Postman](https://prashantsinha.dev/roadmaps/salesforce#ch-15): Requests, responses, status codes; Postman collections and tests
+- [Chapter 15: APIs, HTTP & Postman](https://www.prashantsinha.dev/roadmaps/salesforce#ch-15): Requests, responses, status codes; Postman collections and tests
 - [APIs for Beginners: how to use an API](https://www.youtube.com/watch?v=WXsD0ZgxjRw): freeCodeCamp · the first hour is enough
 - [Postman beginner's course](https://www.youtube.com/watch?v=VywxIQ2ZXw4): freeCodeCamp · requests, collections, variables, tests
 - [Trailhead: API Basics](https://trailhead.salesforce.com/content/learn/modules/api_basics)
@@ -309,7 +309,7 @@ Goal: Let other systems into Salesforce safely: pick the right API and OAuth flo
 In plain words: OAuth is the hotel front desk: instead of handing an app your master key (your password), it issues a key card that opens only certain doors and expires.
 
 - [Salesforce integration crash course (100 min)](https://www.youtube.com/watch?v=2myol9hI28c): SFDCFacts Academy
-- [Chapter 16: Inbound: Salesforce APIs, OAuth & Apex REST](https://prashantsinha.dev/roadmaps/salesforce#ch-16): Which API, which OAuth flow, your own endpoint
+- [Chapter 16: Inbound: Salesforce APIs, OAuth & Apex REST](https://www.prashantsinha.dev/roadmaps/salesforce#ch-16): Which API, which OAuth flow, your own endpoint
 - [External Client App setup + REST testing in Postman](https://www.youtube.com/watch?v=vgS1S8W0KoA): AITECHONE
 - [Client Credentials flow + Postman demo](https://www.youtube.com/watch?v=GzwbnQgmMRY): Salesforce AI Champions
 - [Trailhead: External Client App Basics](https://trailhead.salesforce.com/content/learn/modules/external-client-app-basics)
@@ -324,7 +324,7 @@ Goal: Call third-party APIs from Salesforce with Named Credentials, async jobs, 
 
 In plain words: Phoning a supplier from your shop: the number and password live in the manager's safe, and you never keep a customer waiting at the till while the supplier is on hold.
 
-- [Chapter 17: Outbound: callouts & third-party APIs](https://prashantsinha.dev/roadmaps/salesforce#ch-17): Named Credentials, error handling, async callouts, mocks
+- [Chapter 17: Outbound: callouts & third-party APIs](https://www.prashantsinha.dev/roadmaps/salesforce#ch-17): Named Credentials, error handling, async callouts, mocks
 - [Apex callouts with Named Credentials](https://www.youtube.com/watch?v=VGLp6g5VRBo): Salesforce Developers · Mini Hacks
 - [Trailhead: Apex Integration Services](https://trailhead.salesforce.com/content/learn/modules/apex_integration_services): REST and SOAP callouts, Apex web services, mocks
 - [Trailhead: External Services](https://trailhead.salesforce.com/content/learn/modules/external-services): Call an API from Flow with no code
@@ -355,7 +355,7 @@ Goal: Design integrations that let systems fail independently: platform events, 
 
 In plain words: Point-to-point integration is phone calls; event-driven integration is a radio station: Salesforce announces once, and every system that cares is listening.
 
-- [Chapter 18: Events, middleware & Slack](https://prashantsinha.dev/roadmaps/salesforce#ch-18): Integration patterns, Platform Events, CDC, MuleSoft, Slack
+- [Chapter 18: Events, middleware & Slack](https://www.prashantsinha.dev/roadmaps/salesforce#ch-18): Integration patterns, Platform Events, CDC, MuleSoft, Slack
 - [Platform Events vs Change Data Capture](https://www.youtube.com/watch?v=JO511z7vu0s): SFDC with DC
 - [Trailhead: Change Data Capture Basics](https://trailhead.salesforce.com/content/learn/modules/change-data-capture)
 - [Slack actions in Salesforce Flow](https://www.youtube.com/watch?v=TIJh8eRxcEo): Salesforce Developers · Mini Hacks
@@ -369,7 +369,7 @@ Goal: Explain the Data 360 pipeline end to end (20% of the Agentforce exam): ing
 
 In plain words: Data 360 is a translator's desk: it pulls customer data from many systems, maps it into one shared language, and works out that 'A. Rao' in the web shop and 'Asha Rao' at the help desk are the same person.
 
-- [Chapter 19: Data 360](https://prashantsinha.dev/roadmaps/salesforce#ch-19): Ingest, harmonize, unify, activate, ground AI
+- [Chapter 19: Data 360](https://www.prashantsinha.dev/roadmaps/salesforce#ch-19): Ingest, harmonize, unify, activate, ground AI
 - [Data streams, DLOs & DMOs in Data 360](https://www.youtube.com/watch?v=fx7C8KAjVqE): Peoplewoo Skills · continue with their Data 360 playlist
 - [Data Cloud crash course: identity resolution & insights](https://www.youtube.com/watch?v=wvYTibJllvs): Salesforce AI Champions
 - [Trailhead: Data 360-Powered Experiences](https://trailhead.salesforce.com/content/learn/modules/data-cloud-powered-experiences)
@@ -385,7 +385,7 @@ Goal: Understand quote-to-cash (catalog, configuration, pricing, quotes, orders,
 
 In plain words: Revenue Cloud is the quoting and billing counter: what to sell, at what price, on what contract, billed when.
 
-- [Chapter 20: Revenue Cloud vs Salesforce CPQ](https://prashantsinha.dev/roadmaps/salesforce#ch-20): Catalog, pricing, quote to cash
+- [Chapter 20: Revenue Cloud vs Salesforce CPQ](https://www.prashantsinha.dev/roadmaps/salesforce#ch-20): Catalog, pricing, quote to cash
 - [Introduction to Revenue Cloud: CPQ & DRO](https://www.youtube.com/watch?v=kNL-9njYHk4): Apex Hours
 - [Revenue Cloud Advanced vs. Salesforce CPQ](https://www.youtube.com/watch?v=bdO2q8JAzog): Redtag
 - [Trailhead: Revenue Cloud foundations](https://trailhead.salesforce.com/content/learn/modules/revenue-lifecycle-management-foundations)
@@ -398,7 +398,7 @@ Goal: Build an agent in the new Agentforce Builder, add a custom topic with Flow
 
 In plain words: An agent is a new employee. Topics are the jobs they're allowed to do, instructions are their training notes, actions are the tools on their desk (a Flow, an Apex method, a prompt), and the reasoning engine is their judgement about which tool to use. Agent Script is the part of the job description that says "always do these steps in this order".
 
-- [Chapter 21: Agentforce agents, subagents & actions](https://prashantsinha.dev/roadmaps/salesforce#ch-21): Reasoning loop, deterministic actions, the Trust Layer
+- [Chapter 21: Agentforce agents, subagents & actions](https://www.prashantsinha.dev/roadmaps/salesforce#ch-21): Reasoning loop, deterministic actions, the Trust Layer
 - [Your complete guide to creating an agent](https://www.youtube.com/watch?v=SngMdYfZ3TU): Salesforce Ben
 - [Introduction to Agent Script: the new Agentforce Builder](https://www.youtube.com/watch?v=vNkYskZ0F4E): Salesforce Dev
 - [Agentforce agents: concepts, use cases and demo](https://www.youtube.com/watch?v=6uwqMLePaP8): Pratima
@@ -417,7 +417,7 @@ Goal: Create each prompt template type, ground it (merge fields, Flow, Apex, ret
 
 In plain words: A prompt template is a mail-merge letter for an AI: fixed wording with blanks filled from your records, so every answer is grounded in real data instead of guesses.
 
-- [Chapter 22: Prompt Builder, grounding & testing](https://prashantsinha.dev/roadmaps/salesforce#ch-22): Template types, grounding, Trust Layer, Testing Center
+- [Chapter 22: Prompt Builder, grounding & testing](https://www.prashantsinha.dev/roadmaps/salesforce#ch-22): Template types, grounding, Trust Layer, Testing Center
 - [Prompt Builder & prompt templates: complete guide](https://www.youtube.com/watch?v=4AXQ4zI_ebY): SalesforceFAQs
 - [Prompt templates with agent actions](https://www.youtube.com/watch?v=WfUcPmdyxJs): Salesforce Hulk
 - [Agentforce 3.0 (2026): agents, prompt templates & Agent Script](https://www.youtube.com/watch?v=25RXCHZknb0): Salesforce Dev
@@ -436,7 +436,7 @@ Goal: Consolidate Data 360 and Agentforce before the exam: finish one agent prop
 
 In plain words: AI Agents is 35% of the exam, and building one agent end to end teaches more than any number of videos. A good moment to start project g2.
 
-- [Agentforce & Data 360 interview tab and module quiz](https://prashantsinha.dev/roadmaps/salesforce#interview-ai): Answer out loud first
+- [Agentforce & Data 360 interview tab and module quiz](https://www.prashantsinha.dev/roadmaps/salesforce#interview-ai): Answer out loud first
 - Finish one agent end to end with a Testing Center suite: Chapter 21's enrollment agent or project g2; record the pass rate
 - Explain grounding, subagents and the Trust Layer out loud: Ask an AI tutor to grade your explanation
 
@@ -465,7 +465,7 @@ Goal: Know OmniStudio's building blocks and what every other cloud is for, for i
 
 In plain words: Salesforce is a shopping mall: most shops share one building (the core platform), and a few neighbours have their own buildings connected by walkways.
 
-- [Chapter 23: OmniStudio & the wider Salesforce map](https://prashantsinha.dev/roadmaps/salesforce#ch-23): FlexCards, OmniScripts, Integration Procedures; every other cloud
+- [Chapter 23: OmniStudio & the wider Salesforce map](https://www.prashantsinha.dev/roadmaps/salesforce#ch-23): FlexCards, OmniScripts, Integration Procedures; every other cloud
 - [Getting started with OmniStudio](https://www.youtube.com/watch?v=VpGLSTgrT9c): Salesforce Apex Hours · then their OmniStudio beginner playlist
 - [Trailhead: OmniStudio Basics](https://trailhead.salesforce.com/content/learn/modules/omnistudio-basics)
 - [Experience Cloud: zero to hero](https://www.youtube.com/watch?v=5oGQ3kQQH94): Salesforce Makes Sense · 26% of sampled job ads
@@ -491,12 +491,12 @@ Goal: Understand Anypoint Platform and API-led connectivity, and design your fir
 
 In plain words: A hub airport for data: each system connects once, and every app reuses those connections.
 
-- [Chapter 24: MuleSoft 1: what it is and how it fits](https://prashantsinha.dev/roadmaps/salesforce#ch-24): Anypoint Platform, API-led connectivity, Apex callout vs MuleSoft
+- [Chapter 24: MuleSoft 1: what it is and how it fits](https://www.prashantsinha.dev/roadmaps/salesforce#ch-24): Anypoint Platform, API-led connectivity, Apex callout vs MuleSoft
 - [MuleSoft from Start: a beginner's guide](https://www.youtube.com/playlist?list=PLb61lESgk6hhqwnhkIlyhbgra4kPZKc9x): ProstDev playlist
 - [Trail: MuleSoft: Design and Manage APIs with Anypoint Platform](https://trailhead.salesforce.com/content/learn/trails/drive-success-with-mulesoft-anypoint-platform)
 - [Trailhead: Anypoint Platform Basics](https://trailhead.salesforce.com/content/learn/modules/anypoint-platform-basics)
 - [Start an Anypoint Platform free trial](https://anypoint.mulesoft.com/login/signup): Only when you can spend the next few weeks on MuleSoft: the trial has a time limit
-- [Design the Course API spec and publish it to Exchange](https://prashantsinha.dev/roadmaps/salesforce#ch-24-example): Chapter 24 lab
+- [Design the Course API spec and publish it to Exchange](https://www.prashantsinha.dev/roadmaps/salesforce#ch-24-example): Chapter 24 lab
 
 Interview question: When would you choose MuleSoft over an Apex callout?
 
@@ -506,12 +506,12 @@ Goal: Build, test and deploy a Mule API over your Salesforce data, with DataWeav
 
 In plain words: A Mule app is a conveyor belt: each request is a box, each station does one job, and DataWeave repacks the contents.
 
-- [Chapter 25: MuleSoft 2: your first Mule app](https://prashantsinha.dev/roadmaps/salesforce#ch-25): Flows, connectors, DataWeave, error handling, MUnit, CloudHub 2.0
+- [Chapter 25: MuleSoft 2: your first Mule app](https://www.prashantsinha.dev/roadmaps/salesforce#ch-25): Flows, connectors, DataWeave, error handling, MUnit, CloudHub 2.0
 - [Get started with Anypoint Code Builder](https://www.youtube.com/watch?v=vby2rMlUCf0): MuleSoft Videos
 - [Build your first Hello Mule application](https://www.youtube.com/watch?v=KkmLvZ20rf8): MuleSoft Videos
 - [Getting started with DataWeave](https://www.youtube.com/watch?v=erJrQ_DEC9o): Between Two Mules
 - [Ten transformations in the DataWeave Playground](https://dataweave.mulesoft.com/learn/playground): map, filter, groupBy, reduce, default
-- [Build and deploy the Course API over Salesforce](https://prashantsinha.dev/roadmaps/salesforce#ch-25-example): Chapter 25 lab
+- [Build and deploy the Course API over Salesforce](https://www.prashantsinha.dev/roadmaps/salesforce#ch-25-example): Chapter 25 lab
 
 Interview question: On Error Continue vs On Error Propagate?
 
@@ -521,11 +521,11 @@ Goal: Build a two-way, idempotent sync with events, batch processing and monitor
 
 In plain words: A courier company: parcels leave Salesforce all day, couriers pick them up, and tracking numbers stop double deliveries.
 
-- [Chapter 26: MuleSoft 3: Salesforce + MuleSoft in production](https://prashantsinha.dev/roadmaps/salesforce#ch-26): Events, sync, batch, idempotency, policies, monitoring
+- [Chapter 26: MuleSoft 3: Salesforce + MuleSoft in production](https://www.prashantsinha.dev/roadmaps/salesforce#ch-26): Events, sync, batch, idempotency, policies, monitoring
 - [Connect your Salesforce org to MuleSoft](https://www.youtube.com/watch?v=5yl-DC5wu1U): Salesforce Developers
 - [How to connect Salesforce to MuleSoft, step by step](https://www.youtube.com/watch?v=EpqdcP_E7Wo): CRM Tutorials Library
 - [Trailhead: Deploy and Manage APIs with Anypoint Platform](https://trailhead.salesforce.com/content/learn/modules/anypoint-platform-deployment-and-management-of-apis)
-- [Sync Accounts between Salesforce and a database](https://prashantsinha.dev/roadmaps/salesforce#ch-26-example): Chapter 26 lab
+- [Sync Accounts between Salesforce and a database](https://www.prashantsinha.dev/roadmaps/salesforce#ch-26-example): Chapter 26 lab
 
 Interview question: How do you avoid duplicates in an integration?
 
@@ -535,8 +535,8 @@ Goal: Turn the track into a portfolio project and decide whether to book MuleSof
 
 In plain words: One working, documented API on GitHub is worth more than three more tutorials.
 
-- [Project m1: Course catalogue API, end to end](https://prashantsinha.dev/roadmaps/salesforce#project-m1): Spec, implementation, policies, tests, README
-- [MuleSoft interview tab and quiz](https://prashantsinha.dev/roadmaps/salesforce#interview-mule)
+- [Project m1: Course catalogue API, end to end](https://www.prashantsinha.dev/roadmaps/salesforce#project-m1): Spec, implementation, policies, tests, README
+- [MuleSoft interview tab and quiz](https://www.prashantsinha.dev/roadmaps/salesforce#interview-mule)
 - [Salesforce Certified MuleSoft Developer: decide whether to book it](https://trailhead.salesforce.com/credentials/mulesoftdeveloperi)
 
 Interview question: Walk me through the API-led design of an order process you built.
@@ -545,7 +545,7 @@ Interview question: Walk me through the API-led design of an order process you b
 
 ### Chapter 0: The Salesforce map: every product and how they connect
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-0
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-0
 
 An interactive tour: tap through every product, play a deal from lead to invoice, and watch an agent at work.
 
@@ -677,7 +677,7 @@ An agent understands the request and decides what to do; Flow, Apex and prompt t
 
 ### Chapter 1: How Salesforce really works: orgs, metadata and multitenancy
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-1
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-1
 
 The apartment-tower model, metadata vs data, sandboxes, and why governor limits exist.
 
@@ -729,7 +729,7 @@ Configuration or code depends on data (a specific record, queue or user Id) that
 
 ### Chapter 2: Data modeling: objects, fields and relationships
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-2
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-2
 
 Objects, field types, Lookup vs Master-Detail vs junction, roll-ups and formulas.
 
@@ -879,7 +879,7 @@ One parent with more than about 10,000 children (account skew) or one user ownin
 
 ### Chapter 3: Users and the 4-layer security model
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-3
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-3
 
 Profiles, permission sets, roles, OWD, sharing rules, and Apex that respects them.
 
@@ -1039,7 +1039,7 @@ Inventory what each profile grants, create a minimal base profile, build permiss
 
 ### Chapter 4: Automation: validation rules, Flow and approvals
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-4
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-4
 
 Which automation tool when, before- vs after-save flows, scheduled paths, fault paths.
 
@@ -1173,7 +1173,7 @@ Consolidate by purpose: field updates in before-save flows, actions in a few aft
 
 ### Chapter 5: Data management, reports and dashboards
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-5
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-5
 
 Import Wizard vs Data Loader, upsert with External IDs, exports, report types, dashboards.
 
@@ -1319,7 +1319,7 @@ Matching and duplicate rules work for the UI and the API; integrations should up
 
 ### Chapter 6: Sales Cloud: from lead to order
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-6
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-6
 
 Leads and conversion, opportunities, price books, quotes, orders and contracts.
 
@@ -1458,7 +1458,7 @@ When account access and forecasting depend on territories (geography, industry, 
 
 ### Chapter 7: Service Cloud: from case to resolution
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-7
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-7
 
 Channels, assignment, Omni-Channel, entitlements and milestones, knowledge, field service.
 
@@ -1587,7 +1587,7 @@ Milestone violation rate, first-response and resolution times, backlog by queue,
 
 ### Chapter 8: Your developer toolkit: VS Code, Salesforce CLI, Git and debug logs
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-8
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-8
 
 Source-driven development, the sf commands you'll use daily, deployment and where to look when it breaks.
 
@@ -1744,7 +1744,7 @@ They group metadata into versioned, installable modules with declared dependenci
 
 ### Chapter 9: Apex and SOQL fundamentals
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-9
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-9
 
 Types, collections, SOQL and SOSL, DML vs Database methods, classes, and the Map pattern.
 
@@ -1955,7 +1955,7 @@ Separate concerns: thin trigger handlers, services for business logic, selectors
 
 ### Chapter 10: Triggers and the order of execution
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-10
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-10
 
 Before vs after, context variables, one trigger per object, recursion, and the save order.
 
@@ -2138,7 +2138,7 @@ Check a Custom Metadata record, a hierarchy Custom Setting, or a "Bypass Trigger
 
 ### Chapter 11: Bulkification and governor limits
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-11
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-11
 
 Why 200 records break naive code, the numbers to memorise, and how to prove your code is bulk-safe.
 
@@ -2308,7 +2308,7 @@ They come from concurrent updates to the same parent (roll-ups, skew). Order loa
 
 ### Chapter 12: Testing and debugging Apex
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-12
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-12
 
 Test anatomy, data factories, bulk/negative/permission tests, mocks, and reading debug logs.
 
@@ -2506,7 +2506,7 @@ Shared static state, reliance on org data, unique-field collisions, time-depende
 
 ### Chapter 13: Asynchronous Apex: future, Queueable, Batch and Schedulable
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-13
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-13
 
 Which async tool when, callouts from triggers, Batch with Database.Stateful, scheduling and testing.
 
@@ -2721,7 +2721,7 @@ Batch: built-in chunking from a QueryLocator, fresh limits per chunk, monitoring
 
 ### Chapter 14: Lightning Web Components and Visualforce
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-14
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-14
 
 Component anatomy, decorators, wire vs imperative Apex, events, LMS, and Visualforce MVC with PDFs.
 
@@ -2947,7 +2947,7 @@ Aura is Salesforce's older component framework (still listed as "Lightning Compo
 
 ### Chapter 15: Integration 1: how APIs work, and testing them in Postman
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-15
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-15
 
 HTTP methods, URLs, headers, JSON bodies, status codes; Postman collections, environments and tests.
 
@@ -3106,7 +3106,7 @@ Put the version in the URL (`/v1/`), make only backward-compatible changes withi
 
 ### Chapter 16: Integration 2: letting other systems in: Salesforce APIs, OAuth 2.0 and Apex REST
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-16
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-16
 
 REST, Bulk, SOAP, Composite and Pub/Sub APIs; OAuth flows; External Client Apps; your own REST endpoint.
 
@@ -3325,7 +3325,7 @@ Monitor usage (/limits, Event Monitoring), give each system its own integration 
 
 ### Chapter 17: Integration 3: calling third-party APIs: callouts, Named Credentials and error handling
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-17
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-17
 
 HttpRequest, Named and External Credentials, timeouts, retries, idempotency, async callouts, mocks, no-code options.
 
@@ -3503,7 +3503,7 @@ An External Credential with a per-user principal using the browser flow: each us
 
 ### Chapter 18: Integration 4: events, middleware and Slack: plugging other platforms into your business process
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-18
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-18
 
 The six integration patterns, Platform Events, Change Data Capture, MuleSoft, Salesforce Connect, webhooks and Slack.
 
@@ -3673,7 +3673,7 @@ CDC out to middleware, ERP changes into Salesforce by upsert on external IDs, lo
 
 ### Chapter 19: Data 360: ingest, harmonize, unify, activate
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-19
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-19
 
 Data streams, DLOs and DMOs, identity resolution, calculated insights, segments, zero copy, AI grounding.
 
@@ -3809,7 +3809,7 @@ Bring the data into Data 360 (zero copy or ingestion), map it to DMOs, unify ide
 
 ### Chapter 20: Revenue Cloud vs Salesforce CPQ: from quote to cash
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-20
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-20
 
 Product catalog, configurator, pricing, quotes, orders, fulfilment orchestration and billing, old and new.
 
@@ -3942,7 +3942,7 @@ On order activation, publish an event that middleware turns into an ERP sales or
 
 ### Chapter 21: Agentforce: agents, subagents, instructions and actions
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-21
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-21
 
 The reasoning loop, subagents (formerly topics), Flow and Apex actions, Agent Script, the Trust Layer.
 
@@ -4118,7 +4118,7 @@ An Apex action calling out through a Named Credential, External Services built f
 
 ### Chapter 22: Prompt Builder, grounding, testing and governance
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-22
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-22
 
 Template types, merge fields, Flow and Apex grounding, retrievers, the Trust Layer, Testing Center.
 
@@ -4274,7 +4274,7 @@ Keep them in source control as metadata, activate versions deliberately, test be
 
 ### Chapter 23: OmniStudio and the wider Salesforce map
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-23
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-23
 
 FlexCards, OmniScripts, Data Mappers, Integration Procedures; Experience, Marketing, Commerce, Field Service, Slack, Tableau, MuleSoft.
 
@@ -4418,7 +4418,7 @@ A guest profile with minimal access and secure guest settings, no direct record 
 
 ### Chapter 24: MuleSoft 1: what it is, and how it fits with Salesforce
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-24
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-24
 
 Anypoint Platform, API-led connectivity, and when MuleSoft beats an Apex callout.
 
@@ -4573,7 +4573,7 @@ Composer is no-code integration for admins and business users with a fixed set o
 
 ### Chapter 25: MuleSoft 2: your first Mule app: flows, connectors and DataWeave
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-25
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-25
 
 Mule events, flows, connectors, DataWeave transformations, error handling, MUnit and CloudHub 2.0.
 
@@ -4744,7 +4744,7 @@ Property files per environment (selected with a runtime property), Secure Config
 
 ### Chapter 26: MuleSoft 3: Salesforce and MuleSoft in production: events, sync, security and operations
 
-Link: https://prashantsinha.dev/roadmaps/salesforce#ch-26
+Link: https://www.prashantsinha.dev/roadmaps/salesforce#ch-26
 
 Salesforce Connector auth and operations, platform events and CDC listeners, batch, idempotency, API policies, monitoring.
 
