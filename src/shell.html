@@ -96,7 +96,7 @@
       <div class="hero">
         <div class="stack">
           <div class="row"><span class="pill phase" id="tPhase">Phase</span><span class="pill num" id="tDates">dates</span></div>
-          <h1 id="tTitle">This week</h1>
+          <h2 class="h1" aria-level="1" id="tTitle">This week</h2>
           <p class="muted" id="tGoal"></p>
         </div>
         <div class="count"><b class="num" id="tDays">0</b><span class="muted">core weeks to go</span></div>
@@ -148,7 +148,7 @@
     <section class="view" data-view="roadmap" id="v-roadmap" hidden>
       <div class="stack">
         <span class="eyebrow">Self-paced · 31 core weeks + 4 optional MuleSoft weeks · no deadlines</span>
-        <h1>The roadmap</h1>
+        <h2 class="h1" aria-level="1">The roadmap</h2>
         <p class="muted" style="max-width:68ch">Order matters. Admin comes first because every Apex question assumes you know objects, security and Flow. Developer comes next because Agentforce actions are Flows and Apex. Data 360 sits right before Agentforce because it's 20% of that exam. A week is a unit of work, not a calendar week: stay as long as a topic needs, and mark it finished when you can explain it. Tick items as you go; progress saves automatically.</p>
       </div>
       <div class="card">
@@ -161,7 +161,7 @@
     <section class="view ph-orient" data-view="ch-1" id="v-ch-1" hidden>
       <div class="stack">
         <div class="row"><span class="pill phase ph-orient">Chapter 1 · Week 0</span><span class="pill">Part A · Platform &amp; Admin</span><span class="pill">≈ 60 min with the lab</span><span class="pill">Admin · PD</span></div>
-        <h1>How Salesforce really works: orgs, metadata and multitenancy</h1>
+        <h2 class="h1" aria-level="1">How Salesforce really works: orgs, metadata and multitenancy</h2>
         <p class="muted" style="max-width:68ch">Everything later in this plan (security, governor limits, deployments, even why Agentforce needs a "trust layer") grows out of the three ideas on this page. Two years of working in an existing org usually teaches the buttons, not these ideas.</p>
         <div data-slot="toc"></div>
       </div>
@@ -399,7 +399,7 @@ System.debug(<span class="s">'DML      : '</span> + Limits.getDmlStatements() + 
     <section class="view" data-view="course" id="v-course" hidden>
       <div class="stack">
         <span class="eyebrow">27 chapters · 7 parts · written for a beginner</span>
-        <h1>The course</h1>
+        <h2 class="h1" aria-level="1">The course</h2>
         <p class="muted" style="max-width:68ch">Read the chapters in order; each one assumes the ones before it. Every chapter has the same eight stops, so you always know where you are: <b>watch</b> (exact video timestamps) → <b>everyday analogy</b> → <b>flowchart</b> → <b>2-year developer gap check</b> → <b>worked example</b> → <b>missing-skill radar</b> → <b>interview corner</b> → <b>2-question quiz</b>.</p>
       </div>
       <div class="stats3" id="courseStats"></div>
@@ -412,7 +412,7 @@ System.debug(<span class="s">'DML      : '</span> + Limits.getDmlStatements() + 
     <section class="view" data-view="videos" id="v-videos" hidden>
       <div class="stack">
         <span class="eyebrow">Real chapter timestamps, checked against YouTube in Nov 2026</span>
-        <h1>Video guide</h1>
+        <h2 class="h1" aria-level="1">Video guide</h2>
         <p class="muted" style="max-width:68ch">Your two spine videos, split into their 74 real chapters and mapped to the course. Tap a timestamp to open YouTube at that exact moment; tick each chapter when you've watched it (ticks here and in the chapters stay in sync). The real running times are 11:01:18 and 7:39:41, slightly shorter than the 11:15 and 7:55 in your notes file.</p>
         <div class="row"><a class="btn ghost" href="#vg-a">Admin Masterclass</a><a class="btn ghost" href="#vg-d">Developer Masterclass</a><a class="btn ghost" href="#vg-gaps">What they don't cover</a><a class="btn ghost" href="#vg-shelf">Video for every tool</a></div>
       </div>
@@ -433,7 +433,7 @@ System.debug(<span class="s">'DML      : '</span> + Limits.getDmlStatements() + 
     <section class="view" data-view="interview" id="v-interview" hidden>
       <div class="stack">
         <span class="eyebrow">Every chapter's questions, grouped by module · answers stay hidden until you click</span>
-        <h1>Interview prep</h1>
+        <h2 class="h1" aria-level="1">Interview prep</h2>
         <p class="muted" style="max-width:68ch">Answer each question out loud first, then open it to check. Tick <b>I can answer this</b> when you could explain it to an interviewer without notes; hide those to focus on the rest. Each module ends with a scenario quiz.</p>
       </div>
       <div class="tabs" id="ivTabs" role="tablist"></div>
@@ -457,7 +457,7 @@ After 8 questions, list my weakest topics.</pre></div>
     <section class="view" data-view="projects" id="v-projects" hidden>
       <div class="stack">
         <span class="eyebrow">Optional · separate hours · not counted in the weekly plan</span>
-        <h1>Portfolio projects</h1>
+        <h2 class="h1" aria-level="1">Portfolio projects</h2>
         <p class="muted" style="max-width:68ch">Real business problems to build, put on GitHub and talk about in interviews. Each project gives you the brief, what to ship, step-by-step instructions with hidden hints, acceptance criteria, stretch goals, a README template and the one-paragraph pitch.</p>
       </div>
       <div class="stats3" id="prStats"></div>
@@ -477,7 +477,7 @@ After 8 questions, list my weakest topics.</pre></div>
     <section class="view" data-view="explore" id="v-explore" hidden>
       <div class="stack">
         <span class="eyebrow">Optional · good to learn after the core plan · every link checked in Nov 2026</span>
-        <h1>Beyond the exams</h1>
+        <h2 class="h1" aria-level="1">Beyond the exams</h2>
         <p class="muted" style="max-width:68ch">Technologies that make you more valuable once the three certifications are done. None of this is on your exams. Each card says what it is, why it matters for your career, where to start, and the videos, Trailhead content and certification to follow.</p>
       </div>
       <div class="xgrid" id="xList"></div>
@@ -488,7 +488,7 @@ After 8 questions, list my weakest topics.</pre></div>
     <section class="view" data-view="certs" id="v-certs" hidden>
       <div class="stack">
         <span class="eyebrow">Facts from the official exam guides (2026)</span>
-        <h1>Certifications</h1>
+        <h2 class="h1" aria-level="1">Certifications</h2>
         <p class="muted" style="max-width:68ch">All three exams have the same shape: 60 scored multiple-choice questions plus up to 5 unscored, 105 minutes, proctored online or at a test centre, no notes. The bars below are drawn to scale, so the longest bar is where most of your marks come from.</p>
       </div>
       <div id="certList" class="stack" style="gap:22px"></div>
@@ -499,7 +499,7 @@ After 8 questions, list my weakest topics.</pre></div>
     <section class="view" data-view="trailhead" id="v-trailhead" hidden>
       <div class="stack">
         <span class="eyebrow">Free, hands-on, checked automatically</span>
-        <h1>Trailhead plan</h1>
+        <h2 class="h1" aria-level="1">Trailhead plan</h2>
         <p class="muted" style="max-width:68ch">Trailhead is Salesforce's free learning site. Modules teach a topic and then check your work in a real org. Superbadges give you a business problem with no step-by-step help; they're the closest thing to real work and look good on a résumé.</p>
       </div>
 
@@ -538,7 +538,7 @@ After 8 questions, list my weakest topics.</pre></div>
     <section class="view" data-view="library" id="v-library" hidden>
       <div class="stack">
         <span class="eyebrow">Every link here was checked in Nov 2026</span>
-        <h1>Library</h1>
+        <h2 class="h1" aria-level="1">Library</h2>
         <p class="muted" style="max-width:68ch">You don't need everything here. The roadmap already picks the right video and article for each week. Use this page when a topic still feels fuzzy and you want a second explanation.</p>
       </div>
 
